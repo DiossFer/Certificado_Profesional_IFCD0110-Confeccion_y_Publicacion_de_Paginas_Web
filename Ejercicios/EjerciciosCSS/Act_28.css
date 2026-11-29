@@ -1,0 +1,95 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 30px;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 240px);
+    gap: 30px 40px;
+}
+
+.bandera {
+    width: 240px;
+    height: 160px;
+    border: 1px solid #555;
+    position: relative;
+}
+
+.bandera span {
+    position: absolute;
+    top: 3px;
+    left: 2px;
+}
+
+.colombia {
+    background: linear-gradient(
+        to bottom,
+        yellow 0%,
+        yellow 50%,
+        blue 50%,
+        blue 75%,
+        red 75%,
+        red 100%
+    );
+}
+
+.francia {
+    background: linear-gradient(
+        to right,
+        blue 0%,
+        blue 33.33%,
+        white 33.33%,
+        white 66.66%,
+        red 66.66%,
+        red 100%
+    );
+}
+
+.italia {
+    background: linear-gradient(
+        to right,
+        green 0%,
+        green 33.33%,
+        white 33.33%,
+        white 66.66%,
+        red 66.66%,
+        red 100%
+    );
+}
+
+.alemania {
+    background: linear-gradient(
+        to bottom,
+        black 0%,
+        black 33.33%,
+        red 33.33%,
+        red 66.66%,
+        yellow 66.66%,
+        yellow 100%
+    );
+}
+
+.japon {
+    background: radial-gradient(
+        circle,
+        red 0%,
+        red 25%,
+        white 25.5%,
+        white 100%
+    );
+}
+
+.polonia {
+    background: linear-gradient(
+        to bottom,
+        white 0%,
+        white 50%,
+        red 50%,
+        red 100%
+    );
+}

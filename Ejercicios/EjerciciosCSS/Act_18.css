@@ -1,0 +1,36 @@
+	div{
+			width:300px;
+			height:16px;
+			border:1px solid #000000;
+			margin:1px;
+		}
+
+		/*negro*/
+		.negro-safeColor{background-color:black;}
+		.negro-rgb{background-color:rgb(0, 0, 0, 0.75);}
+		.negro-rgba{background-color:rgb(0, 0, 0, 0.50);}
+		.negro-hex{background-color:rgb(0, 0, 0, 0.25);}
+
+		/*gris*/
+		.gris-safeColor{background-color:grey;}
+		.gris-rgb{background-color:rgb(128, 128, 128, 0.75);}
+		.gris-rgba{background-color:rgb(128, 128, 128, 0.50);}
+		.gris-hex{background-color:rgb(128, 128, 128, 0.25);}
+
+		/*rojo*/
+		.rojo-safeColor{background-color:red;}
+		.rojo-rgb{background-color:rgba(255, 0, 0, 0.75);}
+		.rojo-rgba{background-color:rgba(255, 0, 0, 0.50);}
+		.rojo-hex{background-color:rgba(255, 0, 0, 0.25);}
+
+		/* rgba */
+ 		.rosa-1{background-color:rgba(255,20,147,0.1);}
+		.rosa-2{background-color:rgba(255,20,147,0.2);}
+		.rosa-3{background-color:rgba(255,20,147,0.3);}
+		.rosa-4{background-color:rgba(255,20,147,0.4);}
+		.rosa-5{background-color:rgba(255,20,147,0.5);}
+		.rosa-6{background-color:rgba(255,20,147,0.6);}		
+		.rosa-7{background-color:rgba(255,20,147,0.7);}
+		.rosa-8{background-color:rgba(255,20,147,0.8);}
+		.rosa-9{background-color:rgba(255,20,147,0.9);}
+		.rosa-10{background-color:rgba(255,20,147,1);}	

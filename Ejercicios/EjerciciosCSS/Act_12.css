@@ -2,3 +2,81 @@
     margin: 0;
     padding: 0;
 }
+
+.padre{
+    width: 450px;
+    height: 450px;
+    margin: 4px;
+}
+
+.caja {
+  display: inline-block;
+  width: 146px;
+  height: 146px;
+  margin: 2px;
+  background: #ff0164;
+  color: white;
+  font-size: 30px;
+}
+
+.caso_1{
+    display: flex;
+}
+
+.caso_1 .cuadro_1{
+    flex: left;
+}
+
+.caso_1 .cuadro_2{
+    flex: left;
+}
+
+.caso_1 .cuadro_3{
+    flex: left;
+}
+
+.caso_2{
+    position: relative;
+}
+
+.caso_2 .cuadro_1{
+    position: absolute;
+    top: 150px;
+    left: 300px;
+    margin: 2px;
+}
+
+.caso_3 {
+    position: relative;
+}
+
+.caso_3 .cuadro_1 {
+    position: absolute;
+    top: 150px;
+    left: 300px;
+    margin: 2px;
+} 
+.caso_3 .cuadro_2 {
+    position: absolute;
+    top: 0px;
+    left: 150px;
+    margin: 2px;
+}   
+.caso_3 .cuadro_3 {
+    position: absolute;
+    top: 0px;
+    left: 300px;
+    margin: 2px;
+}   
+
+.caso_4 {
+    position: relative;
+    width: 750px;
+}
+
+.caso_4 .cuadro_1 {
+    position: absolute;
+    top: 0px;
+    left: 550px;
+    margin: 2px;
+}   

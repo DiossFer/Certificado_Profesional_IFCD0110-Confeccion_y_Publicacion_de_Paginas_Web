@@ -1,0 +1,23 @@
+/* Tendra una tamaño de [30 (height:30px) + 20 (padding_t) + 10 (padding_b) + 1 (border) ] x [100 (width:100px;) + 1 (border) + 30 (border_l) + 30 (border_r) ] (sin contar margen) */
+/* 61 x 161 */
+.caja-1{
+	width:100px;
+	height:30px;
+	padding:20px 30px 10px;
+	border:1px solid #000;
+	margin:20px 10px;
+
+}
+
+/* Al tener "box-sizing:border-box;" se ajusta todo el extra a la caja por lo que su tamaño final sera de 30 x 100 (sin contar margen) */
+/* 30 x 100 */
+.caja-2{
+
+	box-sizing:border-box;
+	width:100px;
+	height:30px;
+	padding:20px 30px 10px;
+	border:1px solid #000;	
+	margin:20px 10px;
+
+}

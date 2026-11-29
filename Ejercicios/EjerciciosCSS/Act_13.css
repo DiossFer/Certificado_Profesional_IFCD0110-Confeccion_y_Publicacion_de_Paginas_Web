@@ -1,0 +1,32 @@
+/* Enunciado A */
+
+.Enunciado_A .parrafo-1{color:red;}
+.Enunciado_A .parrafo-2{color:green;}
+.Enunciado_A .parrafo-3{color:blue;}
+.Enunciado_A .parrafo-4{color:orange;}
+
+/* Respuesta Enunciado A*/
+.Enunciado_A a {
+    color: inherit;
+}
+/* ******************** */
+
+
+/* Enunciado B */
+div.Enunciado_B{color:blue;}
+
+/* Respuesta Enunciado B*/
+div.Enunciado_B p:first-child {
+    color: initial;
+}
+div.Enunciado_B p:nth-child(3) {
+    color: initial;
+}
+/* Otra Respuesta Enunciado B*/
+div.Enunciado_B .parrafo-1{
+    color: initial;
+}
+div.Enunciado_B .parrafo-3{
+    color: initial;
+}
+/* ******************** */
