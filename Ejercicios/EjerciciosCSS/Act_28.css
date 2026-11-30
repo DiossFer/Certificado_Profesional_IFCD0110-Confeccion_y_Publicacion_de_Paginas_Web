@@ -30,10 +30,10 @@ body {
     background: linear-gradient(
         to bottom,
         yellow 0%,
-        yellow 50%,
-        blue 50%,
-        blue 75%,
-        red 75%,
+        yellow 33.33%,
+        blue 33.33%,
+        blue 66.66%,
+        red 66.66%,
         red 100%
     );
 }

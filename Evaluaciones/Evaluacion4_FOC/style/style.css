@@ -1,0 +1,414 @@
+/* Generales */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, rgb(220, 232, 242), rgb(244, 247, 251), rgb(213, 227, 239));
+    color: white;
+
+}
+
+.parejo{
+    display: flex;
+    justify-content: space-between;
+
+    width: 75%;
+    margin: 40px auto 20px;
+}
+
+
+/* Cabecera */
+
+header {
+    background-color: rgb(30, 41, 59);  
+    color: white;
+    padding: 20px;
+    text-align: center;
+
+    width: 75%;
+    border-radius: 10px;
+
+    margin: 40px auto 20px;
+
+    border-bottom: #4579ec solid 4px;
+
+}
+
+
+/* Seccion Principal */
+
+section#principal{
+    background-color: white;  
+    color: black;
+    padding: 20px;
+
+    width: 75%;
+    border-radius: 10px;
+
+    margin: 40px auto 20px;
+    
+}
+
+section#principal > h1{
+    color: rgb(30, 41, 59);
+}
+
+section#principal > h2{
+    color: rgb(30, 41, 59);
+    margin-bottom: 20px;
+}
+
+section#principal > cite{
+
+    font-style: normal;
+    color: rgb(30, 41, 59);
+    margin-bottom: 20px;
+}
+
+section#principal > img {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.cuadrito{
+    margin-top: 10px;
+    color: rgb(146, 64, 14); 
+    width: auto;
+    margin-bottom: 20px;
+
+}
+
+.cuadrito span{
+    background-color: rgb(254, 243, 199); 
+    padding: 6px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+
+/* Seccion Datos */
+
+section#datos{
+    background-color: white;  
+    color: black;
+    padding: 20px;
+
+    width: 45%;
+    border-radius: 10px;
+
+
+    
+    
+}
+
+section#datos > h1{
+    color: rgb(30, 41, 59);
+}
+
+section#datos > h2{
+    color: rgb(30, 41, 59);
+    margin-bottom: 20px;
+}
+
+section#datos > div.hermanos > dl{
+    color: rgb(30, 41, 59);
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+section#datos div.hermanos dl dt{
+    margin-top: 15px;
+}
+
+section#datos div.hermanos dl dd{
+    margin-top: 5px;
+    margin-left: 20px;
+}
+
+
+/* Seccion Trailer */
+
+section#trailer{
+    
+    background-color: white;  
+    color: black;
+    padding: 20px;
+
+    width: 45%;
+    border-radius: 10px;
+
+}
+
+section#trailer > h1{
+    color: rgb(30, 41, 59);
+}
+
+section#trailer > iframe{
+    margin: auto;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+
+/* Seccion Conclusión */
+
+section#conclusion{
+    background-color: white;  
+    color: black;
+    padding: 20px;
+
+    width: 75%;
+    border-radius: 10px;
+
+    margin: 40px auto 20px;
+    
+}
+
+section#conclusion > h1{
+    color: rgb(30, 41, 59);
+}
+
+section#conclusion > p{
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+section#conclusion > a{
+    font-style: normal;
+    text-decoration: none;
+    background-color: rgb(30, 41, 59);
+    color: white;
+    font-weight: bold;
+    margin-top: 100px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+
+/* Seccion Elenco */
+
+h1#elenco{
+    color: rgb(30, 41, 59);
+    margin-top: 30px;
+    padding-bottom: 20px;
+    width: 75%;
+    margin: auto;
+
+
+}
+
+h1#elenco span{
+    background-color: white;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+.elenco {
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    width: 75%;
+    margin: auto;
+}
+
+.miembro {
+    padding: 25px;
+    border-radius: 12px;
+    color: rgb(38, 56, 73);
+    transition: 0.2s;
+    background-color: white;
+}
+
+.miembro:hover {
+    transform: translateY(-5px);
+}
+
+.miembro h3 {
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.miembro img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.miembro p {
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.hermanos{
+    display: flex;
+}
+
+
+/* Seccion Soundtruck */
+
+#soundtruck{
+    margin-top: 30px !important;
+}
+
+#soundtruck{
+    margin-top: 30px !important;
+}
+
+h1#soundtruck{
+    color: rgb(30, 41, 59);
+    margin-top: 30px;
+    padding-bottom: 20px;
+    width: 75%;
+    margin: auto;
+}
+
+h1#soundtruck span{
+    background-color: white;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+.fin{
+    width: 75%;
+    margin: auto;
+}
+
+audio{
+    margin-left: 12% !important;
+    margin: auto;
+}
+
+audio::-webkit-media-controls-panel {
+  background-color: white; 
+}
+
+.soundtruck-flotante h3{
+    color: rgb(30, 41, 59);
+    margin-top: 30px !important;
+    padding-bottom: 20px;
+    width: 75%;
+    margin: auto;
+}
+
+.soundtruck-flotante h3 span{
+    background-color: white;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+section.soundtruck{
+
+    width: 75%;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.soundtruck_1{
+    flex: 1;
+}
+
+.soundtruck_2{
+    flex: 2;
+}
+
+.soundtruck_2 img{
+    border-radius: 8px;
+    padding: 10px;
+    background-color: white;
+    margin-left: 10%;
+}
+
+
+/* Otras animaciones */
+
+header{
+    transition: 0.2s;
+}
+
+header:hover {
+    transform: translateY(-5px);
+}
+
+section#datos{
+    transition: 0.2s;
+}
+
+section#datos:hover {
+    transform: translateY(-5px);
+}
+
+section#principal{
+    transition: 0.2s;
+}
+
+section#principal:hover {
+    transform: translateY(-5px);
+}
+
+section#trailer{
+    transition: 0.2s;
+}
+
+section#trailer:hover {
+    transform: translateY(-5px);
+}
+
+h1#elenco span{
+    transition: 0.2s;
+}
+
+h1#elenco:hover {
+    transform: translateY(-2px);
+}
+
+h1#soundtruck span{
+    transition: 0.2s;
+}
+
+h1#soundtruck:hover {
+    transform: translateY(-2px);
+}
+
+
+div.soundtruck-flotante h3 span{
+    transition: 0.2s;
+}
+
+div.soundtruck-flotante h3:hover{
+    transform: translateY(-2px);
+
+}
+
+.soundtruck_2 img{
+    transition: 0.2s;
+}
+.soundtruck_2 img:hover{
+    transform: translateY(-5px);
+}
+
+.miembro:hover {
+    transform: translateY(-5px);
+}
+.miembro:hover {
+    transform: translateY(-5px);
+}
+
+section#conclusion{
+    transition: 0.2s;
+}
+
+section#conclusion:hover {
+    transform: translateY(-5px);
+}
