@@ -319,9 +319,13 @@ footer .decorativa{
     z-index: 1;
 }
 
-#favorita .decorativa{
-    z-index: 2;
-    bottom: 30px;
-    right: 180px;
+.espada{
+    z-index: -1;
+    bottom: -530px;
+    right: 0px;
+
 }
 
+section#destacado h2+p{
+    margin-left: 20px;
+}
