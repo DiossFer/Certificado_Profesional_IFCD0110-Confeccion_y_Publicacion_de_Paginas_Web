@@ -329,3 +329,15 @@ footer .decorativa{
 section#destacado h2+p{
     margin-left: 20px;
 }
+.uta{
+    margin-left:300px;
+}
+
+#categorias{
+    margin-top: 75px !important; 
+    margin-bottom: 200px !important;
+}
+
+h2{
+    text-shadow: var(--shadow_1);
+}

@@ -48,7 +48,7 @@
 
             <a href="index.html" class="activo"><strong>Inicio</strong></a>
             <a href="./web/catalogo.html"><strong>Catalogo</strong></a>
-            <a href="#favorita"><strong>Mi película favorita</strong></a>
+            <a href="#arriba-favoritos"><strong>Mi película favorita</strong></a> <!-- Se ha decidido que en lugar de enviarte a #favorito te mande aqui por estetica y cercania -->
             <a href="./web/contacto.html"><strong>Contacto</strong></a>
 
         </nav>
@@ -102,7 +102,7 @@
                             alt="Cartel de la película El viaje de Chihiro">
 
                         <div class="info-tarjeta">
-                            <h3>El viaje de Chihiro</h3>
+                            <h3 id="arriba-favoritos">El viaje de Chihiro</h3>
                             <p>2001 · Studio Ghibli</p>
                             <span>Fantasía</span>
                         </div>
@@ -157,7 +157,7 @@
 
 
 
-        <img class="decorativa espada" src="multimedia/img_5.png" alt="Imagen decorativa de las espadas de zoro" height="800px">
+        <img id="espada" class="decorativa espada" src="multimedia/img_5.png" alt="Imagen decorativa de las espadas de zoro" height="800px">
 
         <!-- Favorita -->
         <section id="favorita" class="recuadro">
@@ -165,18 +165,36 @@
 
             <h2>Mi pelicula favorita</h2>
 
-            <p>TODO Mi pelicula favorita</p>
+            <p>No tengo exactamente una película que idolatre o sea mi favorita, pero por destacar una película muy completa y cuya franquicia sí es mi preferida, voy a elegir One Piece Film: Red.</p>
+            <p>La película trata de una aventura más de los Sombrero de Paja, en este caso explorando la historia de Uta, un personaje que compartió infancia e ídolo con Luffy. La historia se enfoca mucho en la música, cosa que no me suele agradar, pero en vista de su gran repertorio musical destaca en gran medida.</p>
             
+            <br>
+
+            <div>
+
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/QCEydAPPZUQ?si=OxobnKTy_yZvd2gt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            
+                <img src="./multimedia/img_6.png" class="uta" alt="Imagen decorativa de Luffy y Uta de pequeños (One Piece)" height="300px">
+
+            </div>
 
         </section>
 
 
         <!-- Categorias -->
-        <section id="categorias" class="recuadro">
+        <section id="categorias">
 
-            <h2>Navegación por categorías</h2>
+            <h2 style="text-align: center;">Navegación por categorías</h2>
 
-            <p>TODO hablar de cada categoria y que te lleve al pulsar a la propia categoria dentro de catalogo</p>
+            <!-- Navegacion -->
+            <nav class="menu-categorias">
+
+                <a href="./web/catalogo.html#ghibli">Studio Ghibli</a>
+                <a href="./web/catalogo.html#shinkai">Makoto Shinkai</a>
+                <a href="./web/catalogo.html#clasicos">Grandes clásicos</a>
+                <a href="./web/catalogo.html#drama">Drama y emociones</a>
+
+            </nav>
 
         </section>
 
