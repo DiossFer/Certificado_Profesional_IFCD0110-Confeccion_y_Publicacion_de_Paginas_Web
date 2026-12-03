@@ -1,14 +1,554 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <meta name="author" content="Fernando de Dios Ortega Castro">
+
+    <meta name="description" content="Actividad 1 de la Evaluacion 6 (Evaluacion 3 UF1303) [Catalogo]" >
+
+    <title>Evaluacion 6 FOC (Catalogo)</title>
+
+    <link rel="stylesheet" href="../style/style.css">
+
+    <link rel="stylesheet" href="../style/catalogo.css">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./multimedia/icono.png">
+
 </head>
+
 <body>
     
-    <!-- TODO Catalogo -->
-    <p>---TODO Catalogo---</p>
+    <!-- Arrow-up -->
+    <button id="btn-scroll-top" aria-label="Volver arriba" title="Volver arriba">
+        <svg width="24" height="24" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+
+    <!-- Cabecera -->
+    <header id="inicio">
+
+        
+        <div class="flex">
+
+            <img src="../multimedia/icono.png" alt="Logo de la pagina" height="50px">
+
+            <h1>Anime Verse</h1>
+
+        </div>
+
+        <nav>
+
+            <a href="../index.html" class="inicio"><strong>Inicio</strong></a>
+            <a href="../web/catalogo.html" class="activo"><strong>Catalogo</strong></a>
+            <a href="../index.html#favorita" class="favorita"><strong>Mi película favorita </strong></a>
+            <a href="../web/contacto.html" class="contacto"><strong>Contacto</strong></a>
+
+        </nav>
+
+    </header>
+
+
+    
+    <!-- Main -->
+    <main>
+
+        
+
+        <!-- Presentacion -->
+        <section class="presentacion-catalogo">
+
+            <h1>Catálogo de películas</h1>
+
+            <p>Explora algunas de las películas de anime mas destacadas. Desde las grandes obras de Studio Ghibli hasta los clásicos que marcaron la historia de la animación japonesa.</p>
+
+        </section>
+
+
+        <!-- Navegacion -->
+        <nav class="menu-categorias">
+
+            <a href="#ghibli">Studio Ghibli</a>
+            <a href="#shinkai">Makoto Shinkai</a>
+            <a href="#clasicos">Grandes clásicos</a>
+            <a href="#drama">Drama y emociones</a>
+        </nav>
+
+
+        <!-- ghibli -->
+        <section id="ghibli" class="categoria">
+
+            <h2>Studio Ghibli</h2>
+
+            <p class="descripcion-categoria">
+                Historias llenas de fantasía, naturaleza y aventuras.
+            </p>
+
+            <div class="catalogo">
+
+                <article class="tarjeta">
+                    <a href="./peliculas/el-viaje-de-chihiro.html">
+                        <img src="../multimedia/posters/chihiro.png"
+                            alt="Cartel de El viaje de Chihiro">
+                        <div class="info-tarjeta">
+                            <h3>El viaje de Chihiro</h3>
+                            <p>2001 · Studio Ghibli</p>
+                            <span>Fantasía</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/princesa-mononoke.html">
+                        <img src="../multimedia/posters/mononoke.jpg"
+                            alt="Cartel de La princesa Mononoke">
+                        <div class="info-tarjeta">
+                            <h3>La princesa Mononoke</h3>
+                            <p>1997 · Studio Ghibli</p>
+                            <span>Aventura</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/mi-vecino-totoro.html">
+                        <img src="../multimedia/posters/totoro.jpg"
+                            alt="Cartel de Mi vecino Totoro">
+                        <div class="info-tarjeta">
+                            <h3>Mi vecino Totoro</h3>
+                            <p>1988 · Studio Ghibli</p>
+                            <span>Fantasía</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/el-castillo-ambulante.html">
+                        <img src="../multimedia/posters/castillo-ambulante.jpg"
+                            alt="Cartel de El castillo ambulante">
+                        <div class="info-tarjeta">
+                            <h3>El castillo ambulante</h3>
+                            <p>2004 · Studio Ghibli</p>
+                            <span>Fantasía</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/la-tumba-de-las-luciernagas.html">
+                        <img src="../multimedia/posters/luciernagas.jpg"
+                            alt="Cartel de La tumba de las luciérnagas">
+                        <div class="info-tarjeta">
+                            <h3>La tumba de las luciérnagas</h3>
+                            <p>1988 · Studio Ghibli</p>
+                            <span>Drama</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/porco-rosso.html">
+                        <img src="../multimedia/posters/porco-rosso.jpg"
+                            alt="Cartel de Porco Rosso">
+                        <div class="info-tarjeta">
+                            <h3>Porco Rosso</h3>
+                            <p>1992 · Studio Ghibli</p>
+                            <span>Aventura</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/el-viento-se-levanta.html">
+                        <img src="../multimedia/posters/viento-se-levanta.jpg"
+                            alt="Cartel de El viento se levanta">
+                        <div class="info-tarjeta">
+                            <h3>El viento se levanta</h3>
+                            <p>2013 · Studio Ghibli</p>
+                            <span>Drama</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/el-recuerdo-de-marnie.html">
+                        <img src="../multimedia/posters/marnie.jpg"
+                            alt="Cartel de El recuerdo de Marnie">
+                        <div class="info-tarjeta">
+                            <h3>El recuerdo de Marnie</h3>
+                            <p>2014 · Studio Ghibli</p>
+                            <span>Drama</span>
+                        </div>
+                    </a>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- makoto shinkai -->
+        <section id="shinkai" class="categoria">
+
+            <h2>Makoto Shinkai</h2>
+
+            <p class="descripcion-categoria">
+                Películas que destacan por su espectacular apartado visual,
+                sus historias románticas y sus emociones.
+            </p>
+
+            <div class="catalogo">
+
+                <article class="tarjeta">
+                    <a href="./peliculas/your-name.html">
+                        <img src="../multimedia/posters/your-name.jpg"
+                            alt="Cartel de Your Name">
+                        <div class="info-tarjeta">
+                            <h3>Your Name</h3>
+                            <p>2016 · CoMix Wave Films</p>
+                            <span>Romance</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/el-tiempo-contigo.html">
+                        <img src="../multimedia/posters/tiempo-contigo.jpg"
+                            alt="Cartel de El tiempo contigo">
+                        <div class="info-tarjeta">
+                            <h3>El tiempo contigo</h3>
+                            <p>2019 · CoMix Wave Films</p>
+                            <span>Romance</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/suzume.html">
+                        <img src="../multimedia/posters/suzume.jpg"
+                            alt="Cartel de Suzume">
+                        <div class="info-tarjeta">
+                            <h3>Suzume</h3>
+                            <p>2022 · CoMix Wave Films</p>
+                            <span>Aventura</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/el-jardin-de-las-palabras.html">
+                        <img src="../multimedia/posters/jardin-palabras.jpg"
+                            alt="Cartel de El jardín de las palabras">
+                        <div class="info-tarjeta">
+                            <h3>El jardín de las palabras</h3>
+                            <p>2013 · CoMix Wave Films</p>
+                            <span>Romance</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/5-centimetros-por-segundo.html">
+                        <img src="../multimedia/posters/5-centimetros.jpg"
+                            alt="Cartel de 5 centímetros por segundo">
+                        <div class="info-tarjeta">
+                            <h3>5 centímetros por segundo</h3>
+                            <p>2007 · CoMix Wave Films</p>
+                            <span>Drama</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/el-lugar-que-nos-prometimos.html">
+                        <img src="../multimedia/posters/lugar-prometimos.jpg"
+                            alt="Cartel de El lugar que nos prometimos">
+                        <div class="info-tarjeta">
+                            <h3>El lugar que nos prometimos</h3>
+                            <p>2004 · CoMix Wave Films</p>
+                            <span>Ciencia ficción</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/viaje-a-agartha.html">
+                        <img src="../multimedia/posters/agartha.jpg"
+                            alt="Cartel de Viaje a Agartha">
+                        <div class="info-tarjeta">
+                            <h3>Viaje a Agartha</h3>
+                            <p>2011 · CoMix Wave Films</p>
+                            <span>Aventura</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/ella-y-su-gato.html">
+                        <img src="../multimedia/posters/ella-y-su-gato.jpg"
+                            alt="Cartel de Ella y su gato">
+                        <div class="info-tarjeta">
+                            <h3>Ella y su gato</h3>
+                            <p>1999 · CoMix Wave Films</p>
+                            <span>Drama</span>
+                        </div>
+                    </a>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- grandes clasicos -->
+        <section id="clasicos" class="categoria">
+
+            <h2>Grandes clásicos del anime</h2>
+
+            <p class="descripcion-categoria">
+                Obras que marcaron un antes y un después en la historia
+                de la animación japonesa.
+            </p>
+
+            <div class="catalogo">
+
+                <article class="tarjeta">
+                    <a href="./peliculas/akira.html">
+                        <img src="../multimedia/posters/akira.jpg"
+                            alt="Cartel de Akira">
+                        <div class="info-tarjeta">
+                            <h3>Akira</h3>
+                            <p>1988 · Tokyo Movie Shinsha</p>
+                            <span>Ciencia ficción</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/ghost-in-the-shell.html">
+                        <img src="../multimedia/posters/ghost-shell.jpg"
+                            alt="Cartel de Ghost in the Shell">
+                        <div class="info-tarjeta">
+                            <h3>Ghost in the Shell</h3>
+                            <p>1995 · Production I.G</p>
+                            <span>Ciencia ficción</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/ninja-scroll.html">
+                        <img src="../multimedia/posters/ninja-scroll.jpg"
+                            alt="Cartel de Ninja Scroll">
+                        <div class="info-tarjeta">
+                            <h3>Ninja Scroll</h3>
+                            <p>1993 · Madhouse</p>
+                            <span>Acción</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/perfect-blue.html">
+                        <img src="../multimedia/posters/perfect-blue.jpg"
+                            alt="Cartel de Perfect Blue">
+                        <div class="info-tarjeta">
+                            <h3>Perfect Blue</h3>
+                            <p>1997 · Madhouse</p>
+                            <span>Thriller psicológico</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/castillo-en-el-cielo.html">
+                        <img src="../multimedia/posters/castillo-cielo.jpg"
+                            alt="Cartel de El castillo en el cielo">
+                        <div class="info-tarjeta">
+                            <h3>El castillo en el cielo</h3>
+                            <p>1986 · Studio Ghibli</p>
+                            <span>Aventura</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/ghost-in-the-shell-2.html">
+                        <img src="../multimedia/posters/ghost-shell-2.jpg"
+                            alt="Cartel de Ghost in the Shell 2: Innocence">
+                        <div class="info-tarjeta">
+                            <h3>Ghost in the Shell 2: Innocence</h3>
+                            <p>2004 · Production I.G</p>
+                            <span>Ciencia ficción</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/royal-space-force.html">
+                        <img src="../multimedia/posters/royal-space-force.jpg"
+                            alt="Cartel de Royal Space Force">
+                        <div class="info-tarjeta">
+                            <h3>Royal Space Force</h3>
+                            <p>1987 · Gainax</p>
+                            <span>Ciencia ficción</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/paprika.html">
+                        <img src="../multimedia/posters/paprika.jpg"
+                            alt="Cartel de Paprika">
+                        <div class="info-tarjeta">
+                            <h3>Paprika</h3>
+                            <p>2006 · Madhouse</p>
+                            <span>Fantasía</span>
+                        </div>
+                    </a>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- drama -->
+        <section id="drama" class="categoria">
+
+            <h2>Drama y emociones</h2>
+
+            <p class="descripcion-categoria">
+                Historias conmovedoras que exploran las relaciones humanas,
+                la superación personal y las emociones.
+            </p>
+
+            <div class="catalogo">
+
+                <article class="tarjeta">
+                    <a href="./peliculas/una-voz-silenciosa.html">
+                        <img src="../multimedia/posters/voz-silenciosa.jpg"
+                            alt="Cartel de Una voz silenciosa">
+                        <div class="info-tarjeta">
+                            <h3>Una voz silenciosa</h3>
+                            <p>2016 · Kyoto Animation</p>
+                            <span>Drama</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/wolf-children.html">
+                        <img src="../multimedia/posters/wolf-children.jpg"
+                            alt="Cartel de Wolf Children">
+                        <div class="info-tarjeta">
+                            <h3>Wolf Children</h3>
+                            <p>2012 · Studio Chizu</p>
+                            <span>Drama</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/maquia.html">
+                        <img src="../multimedia/posters/maquia.jpg"
+                            alt="Cartel de Maquia">
+                        <div class="info-tarjeta">
+                            <h3>Maquia</h3>
+                            <p>2018 · P.A. Works</p>
+                            <span>Fantasía</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/el-chico-y-la-garza.html">
+                        <img src="../multimedia/posters/chico-garza.jpg"
+                            alt="Cartel de El chico y la garza">
+                        <div class="info-tarjeta">
+                            <h3>El chico y la garza</h3>
+                            <p>2023 · Studio Ghibli</p>
+                            <span>Fantasía</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/josee-el-tigre-y-los-peces.html">
+                        <img src="../multimedia/posters/josee.jpg"
+                            alt="Cartel de Josee, el tigre y los peces">
+                        <div class="info-tarjeta">
+                            <h3>Josee, el tigre y los peces</h3>
+                            <p>2020 · Bones</p>
+                            <span>Romance</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/colorful.html">
+                        <img src="../multimedia/posters/colorful.jpg"
+                            alt="Cartel de Colorful">
+                        <div class="info-tarjeta">
+                            <h3>Colorful</h3>
+                            <p>2010 · Sunrise</p>
+                            <span>Drama</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/en-este-rincon-del-mundo.html">
+                        <img src="../multimedia/posters/rincon-mundo.jpg"
+                            alt="Cartel de En este rincón del mundo">
+                        <div class="info-tarjeta">
+                            <h3>En este rincón del mundo</h3>
+                            <p>2016 · MAPPA</p>
+                            <span>Drama histórico</span>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="tarjeta">
+                    <a href="./peliculas/el-himno-del-corazon.html">
+                        <img src="../multimedia/posters/himno-corazon.jpg"
+                            alt="Cartel de El himno del corazón">
+                        <div class="info-tarjeta">
+                            <h3>El himno del corazón</h3>
+                            <p>2015 · A-1 Pictures</p>
+                            <span>Drama</span>
+                        </div>
+                    </a>
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>Evaluación 3 UF1303 - Anime Verse</p>
+
+        <p>Fernando de Dios Ortega Castro - 2026</p>
+
+    </footer>
+
+
+    <script src="../script/script.js"></script>
+
 
 </body>
 </html>

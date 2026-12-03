@@ -3,13 +3,25 @@
 --Fondo: #0D1126;
 --Fondo_gradiante: linear-gradient(135deg, #0D1126 0%, #1A2142 35%, #1A215A 100%);
 --Tarjetas: #1A2142;
---Color_primario: 	#2456A0;
+
+--Color_primario: 	#202747;
 --Color_secundario: #7B42F6;
+
 --Accion: #E040FB;
---Acento: #FFE082;
+--Acento: rgb(255, 224, 130);
 --Texto_principal: #F4F6FF;
 --Texto_secundario: #9BA6D1;
---HeaderColor: rgba(36, 86, 160, 0.95);
+
+--HeaderColor: rgba(23, 26, 56, 0.95);
+--FooterColor: rgba(23, 26, 56, 0.95);
+
+
+--shadow_1: 0 3px 15px rgba(255, 224, 130, 1);
+--shadow_2: 0 3px 15px rgba(123, 66, 246, 0.7);
+--Sombra: 0 8px 25px rgba(0, 0, 0, 0.3);
+
+--Radio: 12px;
+--Transicion: 0.3s;
 }
 
 
@@ -24,9 +36,68 @@ body {
     font-family: Arial, sans-serif;
     background: var(--Fondo_gradiante);
     color: var(--Texto_principal);
+    
+}
+
+.flex{
+    display: flex;
 }
 
 
+.activo{
+    background-color: var(--Acento);
+    color: var(--Texto_secundario);
+}
+
+/* Flecha */
+
+/* Boton volver arriba */
+#btn-scroll-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+
+    background-color: var(--Color_secundario);
+    color: var(--Texto_principal);
+    border: 1px solid var(--Accion);
+
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: var(--shadow_2);
+    z-index: 1000;
+
+    /* Oculto por defecto */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+
+    transition: opacity var(--Transicion), visibility var(--Transicion), transform var(--Transicion), background-color var(--Transicion);
+}
+
+/* Mostrar */
+#btn-scroll-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Hover */
+#btn-scroll-top:hover {
+    background-color: var(--Accion);
+    transform: translateY(-3px);
+}
+
+/* Pulsar */
+#btn-scroll-top:active {
+    transform: scale(0.95);
+}
 
 /* Cabecera */
 header {
@@ -55,6 +126,7 @@ header h1 {
 
     margin-left: 30px;
     margin-top: 10px;
+    text-shadow: var(--shadow_1);
 
 }
 
@@ -74,15 +146,20 @@ header nav {
 
 nav a {
 
-    text-decoration: none;
-    color: var(--Texto_principal);
 
-    padding: 8px 12px;
-    border-radius: 6px;
+    text-decoration: none;
+
+    color: var(--Texto_principal);
 
     background-color: var(--Tarjetas);
 
-    transition: 0.2s;
+    padding: 12px 20px;
+
+    border-radius: 8px;
+
+    border: 1px solid var(--Color_secundario);
+
+    transition: var(--Transicion);
 
 }
 
@@ -107,6 +184,7 @@ nav a:hover {
     background-color: var(--Color_primario);
 
     border-radius: 12px;
+    box-shadow: var(--Sombra);
 
 }
 
@@ -132,7 +210,7 @@ nav a:hover {
 /* Footer */
 footer {
 
-    background-color: var(--Color_primario);
+    background-color: var(--FooterColor);
     color: var(--Texto_principal);
 
     text-align: center;
@@ -246,3 +324,4 @@ footer .decorativa{
     bottom: 30px;
     right: 180px;
 }
+

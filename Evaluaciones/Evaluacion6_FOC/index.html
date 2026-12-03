@@ -14,6 +14,7 @@
     <title>Evaluacion 6 FOC</title>
 
     <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/catalogo.css">
 
     <link rel="icon" type="image/png" sizes="32x32" href="./multimedia/icono.png">
 
@@ -22,11 +23,20 @@
 
 <body>
 
+    <!-- Arrow-up -->
+    <button id="btn-scroll-top" aria-label="Volver arriba" title="Volver arriba">
+        <svg width="24" height="24" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
     <!-- Cabecera -->
     <header id="inicio">
 
         
-        <div style="display: flex;">
+        <div class="flex">
 
             <img src="./multimedia/icono.png" alt="Logo de la pagina" height="50px">
 
@@ -36,10 +46,10 @@
 
         <nav>
 
-            <a href="index.html" class="inicio">Inicio</a>
-            <a href="./web/catalogo.html" class="catalogo">Catalogo</a>
-            <a href="#favorita" class="favorita">Mi película favorita </a>
-            <a href="./web/contacto.html" class="contacto">Contacto</a>
+            <a href="index.html" class="activo"><strong>Inicio</strong></a>
+            <a href="./web/catalogo.html"><strong>Catalogo</strong></a>
+            <a href="#favorita"><strong>Mi película favorita</strong></a>
+            <a href="./web/contacto.html"><strong>Contacto</strong></a>
 
         </nav>
 
@@ -75,15 +85,77 @@
 
             <p>&nbsp;</p>
 
-            <p>TODO pequeña presentación</p>
+            <p>Descubre algunas de las películas más representativas y reconocidas del cine de animación japonés. Desde aventuras fantásticas hasta historias de ciencia ficción, estas obras han conseguido dejar huella en espectadores de todo el mundo.</p>
 
-            <p>TODO pequeña presentación</p>
-            
+            <p>Una selección de grandes clásicos y éxitos internacionales que muestran la diversidad, creatividad y calidad artística que hacen del anime un género único.</p>
+                        
         </section>
 
-        <section id="peliculas_destacadas">
-            TODO cuando tenga el formato del catalogo poner 4 peliculas destacadas aqui
+
+        <section id="peliculas_destacadas" class="categoria">
+
+            <div class="catalogo">
+
+                <!-- El viaje de Chihiro -->
+                <article class="tarjeta">
+                    <a href="./web/peliculas/el-viaje-de-chihiro.html">
+                        <img src="./multimedia/posters/chihiro.png"
+                            alt="Cartel de la película El viaje de Chihiro">
+
+                        <div class="info-tarjeta">
+                            <h3>El viaje de Chihiro</h3>
+                            <p>2001 · Studio Ghibli</p>
+                            <span>Fantasía</span>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Your Name -->
+                <article class="tarjeta">
+                    <a href="./web/peliculas/your-name.html">
+                        <img src="./multimedia/posters/your-name.jpg"
+                            alt="Cartel de la película Your Name">
+
+                        <div class="info-tarjeta">
+                            <h3>Your Name</h3>
+                            <p>2016 · CoMix Wave Films</p>
+                            <span>Romance</span>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Akira -->
+                <article class="tarjeta">
+                    <a href="./web/peliculas/akira.html">
+                        <img src="./multimedia/posters/akira.jpg"
+                            alt="Cartel de la película Akira">
+
+                        <div class="info-tarjeta">
+                            <h3>Akira</h3>
+                            <p>1988 · Tokyo Movie Shinsha</p>
+                            <span>Ciencia ficción</span>
+                        </div>
+                    </a>
+                </article>
+
+                <!-- La princesa Mononoke -->
+                <article class="tarjeta">
+                    <a href="./web/peliculas/la-princesa-mononoke.html">
+                        <img src="./multimedia/posters/la-princesa-mononoke.jpg"
+                            alt="Cartel de la película La princesa Mononoke">
+
+                        <div class="info-tarjeta">
+                            <h3>La princesa Mononoke</h3>
+                            <p>1997 · Studio Ghibli</p>
+                            <span>Aventura</span>
+                        </div>
+                    </a>
+                </article>
+
+            </div>
+
         </section>
+
 
 
 
@@ -120,9 +192,9 @@
 
         <p>Fernando de Dios Ortega Castro - 2026</p>
 
-        <a href="#inicio">Volver al inicio</a>
-
     </footer>
+
+    <script src="./script/script.js"></script>
 
 </body>
 
