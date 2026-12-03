@@ -1,15 +1,15 @@
-.presentacion-contacto {
+.contacto {
 
     text-align: center;
 
     max-width: 900px;
 
-    margin: 60px auto 40px;
+    margin: 40px auto 40px;
     padding: 30px;
 
 }
 
-.presentacion-contacto h1 {
+.contacto h1 {
 
     font-size: 2.8rem;
 
@@ -21,12 +21,107 @@
 
 }
 
-.presentacion-contacto p {
+.contacto p {
 
     color: var(--Texto_secundario);
 
     font-size: 1.1rem;
 
     line-height: 1.7;
+
+}
+
+.contact{
+    text-align: center;
+
+    max-width: 900px;
+
+    margin: 60px auto 40px;
+    padding: 30px;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+}
+
+
+textarea {
+
+    resize: vertical;
+    min-height: 100px;
+
+}
+
+
+input[type="submit"] {
+    
+    text-align: center;
+
+    max-width: 900px;
+
+    margin: 60px auto 40px;
+
+    padding: 30px;
+
+    display: block;
+    border-radius: var(--Radio);
+    
+    background-color: var(--Tarjetas);
+    color: var(--Texto_principal);
+
+    padding: 14px;
+    margin-top: 15px;
+    cursor: pointer;
+    
+    transition: var(--Transicion);
+    
+    box-shadow: var(--shadow_2);
+
+}
+
+
+input[type="submit"]:hover {
+
+    background-color: var(--Color_secundario);
+
+    transform: translateY(-1px);
+
+}
+
+
+
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+    text-align: center;
+
+    width: 900px;
+    max-width: 900px;
+
+    margin: 60px auto 40px;
+
+    padding: 30px;
+
+    background-color: var(--Color_primario);
+    
+    display: block;
+
+    font-size: 0.95rem;
+    
+    color: var(--Texto_principal);
+    
+    border: 1.5px solid var(--Color_primario);
+    
+    border-radius: var(--Radio);
+    
+    transition: var(--Transicion);
+    
+    outline: none;
+    box-shadow: var(--shadow_2);
+
 
 }
