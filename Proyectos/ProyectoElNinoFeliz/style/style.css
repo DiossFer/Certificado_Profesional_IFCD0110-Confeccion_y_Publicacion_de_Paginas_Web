@@ -1,0 +1,44 @@
+/* Variables */
+:root {
+--Fondo: #0D1126;
+--Fondo_gradiante: linear-gradient(135deg, #0D1126 0%, #1A2142 35%, #1A215A 100%);
+--Tarjetas: #1A2142;
+
+--Color_primario: 	#202747;
+--Color_secundario: #7B42F6;
+
+--Accion: #E040FB;
+--Acento: rgb(255, 224, 130);
+--Texto_principal: #F4F6FF;
+--Texto_secundario: #9BA6D1;
+
+--HeaderColor: rgba(23, 26, 56, 0.95);
+--FooterColor: rgba(23, 26, 56, 0.95);
+
+
+--shadow_1: 0 3px 15px rgba(255, 224, 130, 1);
+--shadow_2: 0 3px 15px rgba(123, 66, 246, 0.7);
+--Sombra: 0 8px 25px rgba(0, 0, 0, 0.3);
+
+--Radio: 12px;
+--Transicion: 0.3s;
+}
+
+
+
+/* Generales */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--Fondo_gradiante);
+    color: var(--Texto_principal);
+    
+}
+
+.flex{
+    display: flex;
+}
