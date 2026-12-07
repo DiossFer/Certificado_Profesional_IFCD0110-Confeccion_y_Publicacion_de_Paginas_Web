@@ -9,49 +9,68 @@
 
     <meta name="author" content="Fernando de Dios Ortega Castro">
 
-    <meta name="description" content="Proyecto sobre la empresa ficticia El Niño Feliz" >
+    <meta name="description" content="Celebra tus momentos especiales en El Niño Feliz. Juegos, diversión y celebraciones para disfrutar en familia." >
 
     <title>El Niño Feliz</title>
 
     <link rel="stylesheet" href="style/style.css">
 
-    <link rel="icon" type="image/png" sizes="32x32" href="./multimedia/icono.png">
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./multimedia/logo.png">
 
 </head>
 
 
 <body>
 
-    <!-- Arrow-up -->
-    <button id="btn-scroll-top" aria-label="Volver arriba" title="Volver arriba">
-        <svg width="24" height="24" viewBox="0 0 24 24"
-            fill="none" stroke="currentColor" stroke-width="2.5"
-            stroke-linecap="round" stroke-linejoin="round">
-            <path d="M18 15l-6-6-6 6"/>
-        </svg>
-    </button>
+
+    <!-- Botones Flotantes -->
+    <div class="botones-flotantes">
+
+        <!-- Arrow-up -->
+        <button id="btn-scroll-top" aria-label="Volver arriba" title="Volver arriba">
+            <svg width="24" height="24" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 15l-6-6-6 6"/>
+            </svg>
+        </button>
+
+        <!-- WhatsApp -->
+        <a href="./web/contacto.html#contacto" class="boton-flotante whatsapp"
+            aria-label="Contactar por WhatsApp" title="WhatsApp">
+            <img src="./multimedia/ico_1.png" alt="Icono de WhatsApp">
+        </a>
+
+        <!-- Correo electronico -->
+        <a href="./web/contacto.html#contacto" class="boton-flotante correo"
+            aria-label="Contactar por correo electrónico" title="Correo electrónico">✉</a>
+
+    </div>
+
 
     <!-- Cabecera -->
     <header id="inicio">
 
-        
-        <div class="flex">
-
-            <img src="./multimedia/icono.png" alt="Logo de la pagina" height="50px">
-
-            <h1></h1>
-
-        </div>
+        <a href="./index.html" class="titulo">
+            <img src="./multimedia/logo.png" alt="Logotipo de El Niño Feliz">
+            <span>El Niño Feliz</span>
+        </a>
 
         <nav>
 
-            <a href="index.html"><strong></strong></a>
-
-            <a href="#"><strong></strong></a>
-
-            <a href="#"><strong></strong></a>
-
-            <a href="#"><strong></strong></a>
+            <ul class="menu-principal">
+                <li><a href="./index.html" class="activo">Inicio</a></li>
+                <li><a href="./web/instalaciones.html">Instalaciones</a></li>
+                <li><a href="./web/celebraciones.html">Celebraciones</a></li>
+                <li><a href="./web/contacto.html">Contacto</a></li>
+                <li><a href="./web/planes.html" class="enlace-resaltar">Planes y tarifas</a></li>
+            </ul>
 
         </nav>
 
@@ -61,28 +80,251 @@
     <!-- Main -->
     <main>
 
+        <!-- Presentacion -->
+        <section id="presentacion" class="presentacion">
 
-        <section>
+            <div class="contenido-presentacion">
 
+                <p class="etiqueta">Diversión para compartir</p>
+
+                <h1>¡Los mejores momentos comienzan aquí!</h1>
+
+                <p>En El Niño Feliz encontrarás un espacio pensado para disfrutar, jugar y celebrar. Preparamos cada detalle para que niños y familias vivan una experiencia special.</p>
+
+                <a href="./web/planes.html" class="boton boton-principal">Solicitar reserva</a>
+
+            </div>
+
+            <!-- Video decorativo de presentacion -->
+            <div class="espacio-media">
+                <video autoplay muted loop playsinline aria-label="Niños disfrutando de las instalaciones">
+                    <source src="./multimedia/vid_1.mp4" type="video/mp4">
+                    Tu navegador no puede reproducir este vídeo.
+                </video>
+            </div>
+
+        </section>
+
+
+        <!-- Instalaciones -->
+        <section id="instalaciones-destacadas" class="seccion">
+
+            <div class="encabezado-seccion">
+                <p class="etiqueta">Conoce nuestro espacio</p>
+                <h2>Nuestras instalaciones</h2>
+                <p>Un lugar preparado para jugar, compartir y disfrutar de celebraciones inolvidables.</p>
+            </div>
+
+            <!-- Espacio reservado para el futuro carrusel -->
+            <div class="espacio-carrusel">
+                <!-- TODO Carousel -->
+                <p>//TODO Carousel</p>
+            </div>
+
+            <div class="centrado">
+                <a href="./web/instalaciones.html" class="boton boton-secundario">Descubre nuestras instalaciones</a>
+            </div>
+
+        </section>
+
+
+        <!-- Por que elegirnos -->
+        <section id="ventajas" class="seccion seccion-destacada">
+
+            <div class="encabezado-seccion">
+                <p class="etiqueta">Nuestra forma de trabajar</p>
+                <h2>¿Por qué elegirnos?</h2>
+                <p>Queremos que cada celebración sea divertida, cómoda y segura para todos.</p>
+            </div>
+
+            <div class="contenedor-ventajas">
+
+                <!-- Seguridad -->
+                <a href="./web/normas.html" class="tarjeta-ventaja tarjeta-turquesa">
+                    <div class="icono-ventaja">★</div>
+                    <h3>Seguridad</h3>
+                    <p>Un espacio preparado para que los más pequeños disfruten con tranquilidad.</p>
+                    <br>
+                    <strong>Conoce nuestras normas →</strong>
+                </a>
+
+                <!-- Alimentacion -->
+                <a href="./web/alimentacion.html" class="tarjeta-ventaja tarjeta-coral">
+                    <div class="icono-ventaja">♥</div>
+                    <h3>Alimentación</h3>
+                    <p>Opciones de merienda pensadas para completar cada celebración.</p>
+                    <br>
+                    <strong>Descubre nuestros menús →</strong>
+                </a>
+
+                <!-- Personal -->
+                <a href="./web/personal.html" class="tarjeta-ventaja tarjeta-amarilla">
+                    <div class="icono-ventaja">✦</div>
+                    <h3>Personal</h3>
+                    <p>Un equipo atento que acompaña, ayuda a que todo salga genial.</p>
+                    <br>
+                    <strong>Conoce al equipo →</strong>
+                </a>
+
+                <!-- Celebraciones y actividades -->
+                <a href="./web/celebraciones.html" class="tarjeta-ventaja tarjeta-azul">
+                    <div class="icono-ventaja">✿</div>
+                    <h3>Celebraciones y actividades</h3>
+                    <p>Propuestas para cumpleaños, fiestas temáticas y ocasiones especiales.</p>
+                    <strong>Descubre las propuestas →</strong>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Ubicacion y preguntas frecuentes -->
+        <section id="informacion" class="seccion">
+
+            <div class="contenedor-informacion">
+
+                <!-- Ubicacion -->
+                <div id="ubicacion" class="bloque-informacion">
+
+                    <div class="encabezado-seccion encabezado-izquierda">
+                        <p class="etiqueta">Ven a visitarnos</p>
+                        <h2>¿Dónde estamos?</h2>
+                        <p>Nos encontrarás en Íllora. ¡Estaremos encantados de recibirte!</p>
+                    </div>
+
+                    <!-- Mapa -->
+                    <div class="espacio-mapa">
+                        <iframe
+                            src="https://www.google.com/maps?q=Calle%20San%20Sebasti%C3%A1n%208%2C%20%C3%8Dllora%2C%20Granada%2C%20Espa%C3%B1a&output=embed"
+                            title="Mapa de ubicación de El Niño Feliz en Calle San Sebastián, 8, Íllora"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+
+                    <p class="direccion">Calle San Sebastián, 8 · Íllora</p>
+
+                </div>
+
+
+                <!-- FAQ -->
+                <div id="preguntas-frecuentes" class="bloque-informacion">
+
+                    <div class="encabezado-seccion encabezado-izquierda">
+                        <p class="etiqueta">Resolvemos tus dudas</p>
+                        <h2>Preguntas frecuentes</h2>
+                        <p>Algunas respuestas que pueden ayudarte a preparar tu celebración.</p>
+                    </div>
+
+                    <div class="lista-preguntas">
+
+                        <details class="pregunta">
+                            <summary>¿Cómo puedo solicitar una reserva?</summary>
+                            <p>Accede a la sección de planes y tarifas, selecciona la opción que prefieras y completa el formulario de solicitud.</p>
+                        </details>
+
+                        <details class="pregunta">
+                            <summary>¿Qué incluye cada plan?</summary>
+                            <p>En la sección de planes y tarifas encontrarás las características y los servicios incluidos en cada opción.</p>
+                        </details>
+
+                        <details class="pregunta">
+                            <summary>¿Se pueden añadir servicios extra?</summary>
+                            <p>Disponemos de diferentes opciones adicionales para adaptar la celebración a tus preferencias.</p>
+                        </details>
+
+                        <details class="pregunta">
+                            <summary>¿Con cuánta antelación debo reservar?</summary>
+                            <p>Te recomendamos realizar la solicitud con la mayor antelación posible para poder organizar todos los detalles.</p>
+                        </details>
+
+                        <a href="./web/contacto.html#preguntas-frecuentes" class="enlace-texto">Ver más preguntas frecuentes →</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Reserva -->
+        <section class="llamada-reserva">
+
+            <h2>¿Preparamos una celebración especial?</h2>
+            <p>Consulta nuestros planes y cuéntanos cómo te gustaría celebrar.</p>
+            <a href="./web/planes.html" class="boton boton-principal">Solicitar reserva</a>
 
         </section>
 
     </main>
 
+
     <!-- Footer -->
     <footer>
 
-        <!-- Aviso Legal -->
-         
-        <!-- Cookies -->
+        <div class="contenido-footer">
 
-        <!-- Aviso Privacidad -->
+            <div class="footer-titulo">
+                <h2>El Niño Feliz</h2>
+                <p>Un espacio para jugar, compartir y crear buenos recuerdos.</p>
+            </div>
 
-        <!-- Acta de Consentimiento -->
+            <div class="footer-enlaces">
+                <h3>Navegación</h3>
+                <ul>
+                    <li><a href="./index.html">Inicio</a></li>
+                    <li><a href="./web/instalaciones.html">Instalaciones</a></li>
+                    <li><a href="./web/celebraciones.html">Celebraciones</a></li>
+                    <li><a href="./web/planes.html">Planes y tarifas</a></li>
+                    <li><a href="./web/contacto.html">Contacto</a></li>
+                </ul>
+            </div>
 
-        <!-- Copyright -->
+            <div class="footer-contacto" id="contacto">
+                <h3>Contacto</h3>
+                <p>Calle San Sebastián, 8</p>
+                <p>Íllora, Granada</p>
+                <p>📞Teléfono:</p>
+                <p>+34 958293120</p>
+                <p>📧Correo electrónico:</p>
+                <p>informacion@ninofeliz.com</p>
+            </div>
+
+            <div class="footer-legal">
+                <h3>Información legal</h3>
+                <ul>
+                    <li><a href="./web/aviso-legal.html">Aviso legal</a></li>
+                    <li><a href="./web/cookies.html">Política de cookies</a></li>
+                    <li><a href="./web/privacidad.html">Aviso de privacidad</a></li>
+                    <li><a href="./web/consentimiento.html">Acta de consentimiento</a></li>
+                    <li><a href="./web/copyright.html">Copyright</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-redes">
+                <h3>Síguenos</h3>
+                <ul>
+                    <li><a href="#" aria-label="Twitter">🐦 Twitter</a></li>
+                    <li><a href="#" aria-label="Facebook">📘 Facebook</a></li>
+                    <li><a href="#" aria-label="Instagram">📸 Instagram</a></li>
+                    <li><a href="#" aria-label="TikTok">🎵 TikTok</a></li>
+                    <li><a href="#" aria-label="YouTube">▶️ YouTube</a></li>
+                    <li><a href="#" aria-label="Pinterest">📌 Pinterest</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="pie-footer">
+            <p>© 2026 El Niño Feliz. Todos los derechos reservados.</p>
+        </div>
 
     </footer>
+
 
     <script src="./script/script.js"></script>
 
