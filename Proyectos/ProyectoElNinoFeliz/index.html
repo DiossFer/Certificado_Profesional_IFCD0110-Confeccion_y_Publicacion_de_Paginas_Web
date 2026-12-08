@@ -115,11 +115,64 @@
                 <p>Un lugar preparado para jugar, compartir y disfrutar de celebraciones inolvidables.</p>
             </div>
 
-            <!-- Espacio reservado para el futuro carrusel -->
-            <div class="espacio-carrusel">
-                <!-- TODO Carousel -->
-                <p>//TODO Carousel</p>
+            <!-- Carrusel -->
+            <div class="carrusel">
+
+                <!-- Boton anterior -->
+                <button type="button" class="carrusel-flecha anterior" id="anterior" aria-label="Imagen anterior">
+                    &#10094;
+                </button>
+
+                <!-- Imagenes -->
+                <div class="carrusel-contenido" id="carrusel-contenido">
+
+                    <!-- Imagen 1 -->
+                    <article class="diapositiva activa">
+                        <img src="./multimedia/img_1.jpg" alt="Parque de bolas">
+                        <div class="informacion-diapositiva">
+                            <h3>Parque de bolas</h3>
+                            <p>Un espacio lleno de diversión para que los más pequeños disfruten jugando.</p>
+                        </div>
+                    </article>
+
+                    <!-- Imagen 2 -->
+                    <article class="diapositiva">
+                        <img src="./multimedia/img_2.jpg" alt="Zona de juegos">
+                        <div class="informacion-diapositiva">
+                            <h3>Zona de juegos</h3>
+                            <p>Actividades y juegos para compartir momentos con amigos.</p>
+                        </div>
+                    </article>
+
+                    <!-- Imagen 3 -->
+                    <article class="diapositiva">
+                        <img src="./multimedia/img_3.jpg" alt="Zona de meriendas">
+                        <div class="informacion-diapositiva">
+                            <h3>Zona de meriendas</h3>
+                            <p>Mesas y espacios preparados para disfrutar de la celebración.</p>
+                        </div>
+                    </article>
+
+                    <!-- Imagen 4 -->
+                    <article class="diapositiva">
+                        <img src="./multimedia/img_4.jpg" alt="Zona de disfraces">
+                        <div class="informacion-diapositiva">
+                            <h3>Disfraces y maquillaje</h3>
+                            <p>Un espacio para dejar volar la imaginación.</p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- Boton siguiente -->
+                <button type="button" class="carrusel-flecha siguiente" id="siguiente" aria-label="Imagen siguiente">
+                    &#10095;
+                </button>
+
             </div>
+
+            <!-- Indicadores -->
+            <div class="indicadores" id="indicadores"></div>
 
             <div class="centrado">
                 <a href="./web/instalaciones.html" class="boton boton-secundario">Descubre nuestras instalaciones</a>
@@ -288,11 +341,12 @@
                 <h3>Contacto</h3>
                 <p>Calle San Sebastián, 8</p>
                 <p>Íllora, Granada</p>
-                <p>📞Teléfono:</p>
+                <p class="flex"><img class="icono" src="./multimedia/ico_8.png" alt="icono teléfono">Teléfono:</p>
                 <p>+34 958293120</p>
-                <p>📧Correo electrónico:</p>
+                <p>✉ Correo electrónico:</p>
                 <p>informacion@ninofeliz.com</p>
             </div>
+
 
             <div class="footer-legal">
                 <h3>Información legal</h3>
@@ -305,17 +359,19 @@
                 </ul>
             </div>
 
+
+
             <div class="footer-redes">
                 <h3>Síguenos</h3>
                 <ul>
-                    <li><a href="#" aria-label="Twitter">🐦 Twitter</a></li>
-                    <li><a href="#" aria-label="Facebook">📘 Facebook</a></li>
-                    <li><a href="#" aria-label="Instagram">📸 Instagram</a></li>
-                    <li><a href="#" aria-label="TikTok">🎵 TikTok</a></li>
-                    <li><a href="#" aria-label="YouTube">▶️ YouTube</a></li>
-                    <li><a href="#" aria-label="Pinterest">📌 Pinterest</a></li>
+                    <li><a class="flex" href="#" aria-label="Twitter"><img class="icono" src="./multimedia/ico_2.png" alt="icono twitter">Twitter</a></li>
+                    <li><a class="flex" href="#" aria-label="Facebook"><img class="icono" src="./multimedia/ico_3.png" alt="icono facebook">Facebook</a></li>
+                    <li><a class="flex" href="#" aria-label="Instagram"><img class="icono" src="./multimedia/ICO_4.avif" alt="icono instagram">Instagram</a></li>
+                    <li><a class="flex" href="#" aria-label="TikTok"><img class="icono" src="./multimedia/ico_5.png" alt="icono tiktok">TikTok</a></li>
+                    <li><a class="flex" href="#" aria-label="YouTube"><img class="icono" src="./multimedia/ico_6.png" alt="icono youtube">YouTube</a></li>
+                    <li><a class="flex" href="#" aria-label="Pinterest"><img class="icono" src="./multimedia/ico_7.png" alt="icono pinterest">Pinterest</a></li>
                 </ul>
-            </div>
+            </div>  
 
         </div>
 
@@ -331,7 +387,3 @@
 </body>
 
 </html>
-
-
-
-
