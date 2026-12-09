@@ -1,0 +1,470 @@
+/* Botones */
+.boton {
+    display: inline-block;
+
+    padding: 13px 25px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-weight: 800;
+    
+    transition: var(--Transicion_1);
+}
+
+.boton-principal {
+    color: var(--Texto_blanco);
+    background-color: var(--Accion);
+    box-shadow: var(--Sombra_3);
+}
+
+.boton-principal:hover {
+    color: var(--Texto_blanco);
+    background-color: var(--btn-destacado);
+    transform: translateY(-3px);
+}
+
+.boton-secundario {
+    background-color: var(--Color_primario);
+    color: var(--Texto_principal);
+}
+
+.boton-secundario:hover {
+    background-color: var(--btn-secundario);
+    transform: translateY(-3px);
+}
+
+
+/* Presentacion */
+.presentacion {
+    width: 90%;
+    max-width: 1200px;
+    min-height: 430px;
+
+    margin: 45px auto 70px;
+    padding: 45px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    
+    border-radius: 25px;
+
+    background: var(--Gradiante_presentacion);
+    box-shadow: var(--Sombra_2);
+}
+
+.contenido-presentacion h1 {
+    font-size: clamp(2.4rem, 4vw, 3.8rem);
+    margin-bottom: 20px;
+}
+
+.contenido-presentacion > p:not(.etiqueta) {
+    max-width: 550px;
+
+    color: var(--Texto_secundario);
+    font-size: 1.08rem;
+
+    margin-bottom: 25px;
+}
+
+
+/* Video */
+.espacio-media {
+    min-height: 290px;
+
+    border: 2px dashed var(--Color_borde);
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0;
+
+    color: var(--Texto_secundario);
+    background-color: var(--Fondo_media);
+
+    overflow: hidden;
+}
+
+.espacio-media video {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+    min-height: 290px;
+
+    object-fit: cover;
+
+    border-radius: 18px;
+}
+
+
+/* Instalaciones */
+.espacio-carrusel {
+    min-height: 250px;
+    margin: 25px 0;
+    padding: 25px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    border: 2px dashed var(--Color_borde);
+    border-radius: var(--Radio);
+
+    background-color: var(--Fondo_carrusel);
+    color: var(--Texto_secundario);
+}
+
+.espacio-carrusel p {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.4rem;
+
+    color: var(--Texto_principal);
+}
+
+.espacio-carrusel span {
+    font-size: 0.9rem;
+}
+
+
+/* Por que elegirnos */
+.seccion-destacada {
+    width: 100%;
+    max-width: none;
+
+    padding: 70px 5%;
+
+    background-color: var(--Fondo_destacado);
+}
+
+.contenedor-ventajas {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Tarjetas */
+.tarjeta-ventaja {
+    display: block;
+    padding: 25px;
+
+    border-radius: var(--Radio);
+    box-shadow: var(--Sombra_2);
+
+    transition: var(--Transicion_1);
+
+    color: var(--Texto_principal);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.tarjeta-ventaja:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta-ventaja h3 {
+    font-size: 1.35rem;
+    margin: 12px 0;
+}
+
+.tarjeta-ventaja p {
+    color: var(--Texto_secundario);
+    margin-bottom: 18px;
+}
+
+.tarjeta-ventaja strong {
+    display: inline-block;
+    font-weight: 800;
+    border-bottom: 2px solid currentColor;
+}
+
+.icono-ventaja {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background-color:rgba(255, 255, 255, 0.8);
+
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.tarjeta-turquesa {
+    background-color: var(--Color_tarjeta_1);
+}
+
+.tarjeta-coral {
+    background-color: var(--Color_tarjeta_2);
+}
+
+.tarjeta-amarilla {
+    background-color: var(--Color_tarjeta_3);
+}
+
+.tarjeta-azul {
+    background-color: var(--Color_tarjeta_4);
+}
+
+
+/* Ubicacion y FAQ */
+.contenedor-informacion {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: start;
+}
+
+
+/* Mapa */
+.espacio-mapa {
+    min-height: 280px;
+
+    border: 2px dashed var(--Color_borde);
+    border-radius: var(--Radio);
+
+    background-color: rgb(232, 243, 244);
+
+    overflow: hidden;
+}
+
+.espacio-mapa iframe {
+    display: block;
+    width: 100%;
+    height: 280px;
+    border: 0;
+}
+
+.direccion {
+    margin-top: 12px;
+    font-weight: 800;
+}
+
+/* FAQ */
+.lista-preguntas {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.pregunta {
+    padding: 17px 19px;
+    
+    border-radius: 12px;
+
+    background-color: var(--Tarjetas);
+    box-shadow: var(--Sombra_2);
+}
+
+.pregunta summary {
+    cursor: pointer;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.08rem;
+    font-weight: 500;
+
+    list-style: none;
+
+    position: relative;
+    padding-right: 28px;
+}
+
+.pregunta summary::-webkit-details-marker {
+    display: none;
+}
+
+.pregunta summary::after {
+    content: "+";
+
+    position: absolute;
+    right: 0;
+    top: -3px;
+
+    color: var(--Color_primario);
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.pregunta[open] summary::after {
+    content: "−";
+}
+
+.pregunta p {
+    color: var(--Texto_secundario);
+    padding-top: 10px;
+}
+
+.enlace-texto {
+    color: var(--Color_primario);
+    font-weight: 800;
+    text-decoration: none;
+
+    margin-top: 5px;
+}
+
+
+/* Reserva */
+.llamada-reserva {
+    margin-top: 75px;
+    padding: 55px 20px;
+
+    background: var(--Gradiante_reserva);
+
+    text-align: center;
+}
+
+.llamada-reserva h2 {
+    font-size: 2.1rem;
+    margin-bottom: 12px;
+}
+
+.llamada-reserva p {
+    margin-bottom: 22px;
+}
+
+
+/* Carrusel de instalaciones */
+.carrusel {
+    position: relative;
+
+    max-width: 950px;
+    height: 420px;
+
+    margin: 25px auto;
+
+    border-radius: var(--Radio);
+
+    overflow: hidden;
+
+    box-shadow: var(--Sombra_2);
+    background-color: var(--Tarjetas);
+}
+
+.carrusel-contenido {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.diapositiva {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+
+    visibility: hidden;
+    transition: opacity 0.6s ease;
+}
+
+.diapositiva.activa {
+    opacity: 1;
+    visibility: visible;
+    z-index: 1;
+}
+
+.diapositiva img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.informacion-diapositiva {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    padding: 35px 25px 25px;
+
+    color: var(--Texto_blanco);
+    background: var(--Degradado_diapositiva);
+}
+
+
+.informacion-diapositiva h3 {
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+.informacion-diapositiva p {
+    max-width: 650px;
+}
+
+/* Flechas */
+.carrusel-flecha {
+    position: absolute;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    z-index: 2;
+
+    width: 45px;
+    height: 45px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: var(--Tarjetas);
+    color: var(--Texto_principal);
+    font-size: 1.3rem;
+
+    cursor: pointer;
+
+    box-shadow: var(--Sombra_2);
+
+    transition: var(--Transicion_1);
+}
+
+.carrusel-flecha:hover {
+    background-color: var(--Accion);
+    color: var(--Texto_blanco);
+}
+
+.anterior {
+    left: 15px;
+}
+
+.siguiente {
+    right: 15px;
+}
+
+/* Indicadores */
+.indicadores {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0 30px;
+}
+
+.indicador {
+    width: 11px;
+    height: 11px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: var(--Color_borde_suave);
+
+    cursor: pointer;
+
+    transition: var(--Transicion_1);
+}
+
+.indicador.activo {
+    background-color: var(--Accion);
+    transform: scale(1.25);
+}
