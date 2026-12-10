@@ -403,6 +403,7 @@
     max-width: 650px;
 }
 
+
 /* Flechas */
 .carrusel-flecha {
     position: absolute;
@@ -442,6 +443,7 @@
     right: 15px;
 }
 
+
 /* Indicadores */
 .indicadores {
     display: flex;
@@ -470,17 +472,10 @@
 }
 
 
-
-/* **************************************************************************************************** */
-/* ========================================= */
-/* RESPONSIVE - PAGINA DE INICIO             */
-/* ========================================= */
-
-
 /* Tablet */
 @media (max-width: 1000px) {
 
-    /* Tarjetas de ventajas */
+    /* Tarjetas de ventajas 2 2 */
     .contenedor-ventajas {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 25px;
@@ -488,24 +483,27 @@
 
 }
 
-
-/* Tablet estrecha y móvil */
+/*  Movil 1 */
 @media (max-width: 800px) {
 
-    /* Presentación: texto arriba y vídeo debajo */
+    /* Texto arriba y video debajo */
     .presentacion {
         grid-template-columns: minmax(0, 1fr);
         gap: 25px;
         min-width: 0;
     }
+    
+    .contenido-presentacion {
+        width: 100%;
+        min-width: 0;
+    }
 
-    .contenido-presentacion,
     .espacio-media {
         width: 100%;
         min-width: 0;
     }
 
-    /* Vídeo */
+    /* Video */
     .espacio-media {
         min-height: 0;
         aspect-ratio: 16 / 9;
@@ -533,10 +531,10 @@
 }
 
 
-/* Móvil */
+/* Móvil 2 */
 @media (max-width: 650px) {
 
-    /* Presentación */
+    /* Presentacion */
     .presentacion {
         width: 92%;
         padding: 25px 20px;
@@ -548,7 +546,7 @@
         font-size: 2rem;
     }
 
-    /* Vídeo */
+    /* Video */
     .espacio-media {
         width: 100%;
         aspect-ratio: 16 / 9;
@@ -570,7 +568,7 @@
         font-size: 1.8rem;
     }
 
-    /* Tarjetas de ventajas */
+    /* Tarjetas 1 1 1 1*/
     .seccion-destacada {
         padding: 45px 4%;
     }
@@ -621,7 +619,7 @@
         height: 250px;
     }
 
-    /* Preguntas frecuentes */
+    /* FAQ */
     .lista-preguntas {
         width: 100%;
         min-width: 0;
@@ -640,20 +638,3 @@
 
 }
 
-
-/* Móviles estrechos */
-@media (max-width: 400px) {
-
-    .contenido-presentacion h1 {
-        font-size: 1.8rem;
-    }
-
-    .encabezado-seccion h2 {
-        font-size: 1.6rem;
-    }
-
-    .llamada-reserva h2 {
-        font-size: 1.5rem;
-    }
-
-}

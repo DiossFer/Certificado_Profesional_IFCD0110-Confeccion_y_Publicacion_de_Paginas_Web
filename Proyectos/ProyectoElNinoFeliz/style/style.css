@@ -425,12 +425,6 @@ footer a:hover {
     border-top: 1px solid var(--Linea_pie);
 }
 
-/* **************************************************************************************************** */
-/* ========================================= */
-/* RESPONSIVE - ELEMENTOS GENERALES          */
-/* ========================================= */
-
-
 /* Desplegables del footer */
 .footer-desplegable > summary {
     display: block;
@@ -438,6 +432,7 @@ footer a:hover {
 
     color: var(--Acento);
     font-family: 'Fredoka', sans-serif;
+    
     font-size: 1.15rem;
     font-weight: 700;
 
@@ -464,7 +459,7 @@ footer a:hover {
 }
 
 
-/* Menú hamburguesa */
+/* Menu hamburguesa */
 .menu-movil > summary {
     display: none;
     cursor: pointer;
@@ -488,7 +483,7 @@ footer a:hover {
 }
 
 
-/* Escritorio */
+/* Escritorio-Tablet */
 @media (min-width: 651px) {
 
     /* El menú y el footer se muestran desplegados */
@@ -552,13 +547,13 @@ footer a:hover {
         margin-left: auto;
     }
 
-    /* Botón hamburguesa */
+    /* Boton hamburguesa */
     .menu-movil > summary {
         display: block;
         padding: 5px;
     }
 
-    /* Menú desplegable */
+    /* Menu desplegable */
     .menu-principal {
         position: absolute;
         top: 100%;
@@ -613,7 +608,9 @@ footer a:hover {
         content: "−";
     }
 
-    .footer-desplegable ul,
+    .footer-desplegable ul {
+        padding-top: 12px;
+    }
     .footer-desplegable div {
         padding-top: 12px;
     }
@@ -625,7 +622,11 @@ footer a:hover {
         gap: 7px;
     }
 
-    .boton-flotante,
+    .boton-flotante{
+        width: 42px;
+        height: 42px;
+    }
+
     #btn-scroll-top {
         width: 42px;
         height: 42px;

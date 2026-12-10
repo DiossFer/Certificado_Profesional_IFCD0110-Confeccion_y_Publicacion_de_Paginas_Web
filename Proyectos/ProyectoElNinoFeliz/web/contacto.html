@@ -26,6 +26,7 @@
 </head>
 
 
+
 <body>
 
 
@@ -42,14 +43,14 @@
         </button>
 
         <!-- WhatsApp -->
-        <a href="../web/contacto.html#contacto" class="boton-flotante whatsapp"
-            aria-label="Contactar por WhatsApp" title="WhatsApp">
+        <a href="https://wa.me/34600000000?text=Hola%2C%20me%20gustar%C3%ADa%20obtener%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="boton-flotante whatsapp" aria-label="Contactar por WhatsApp" title="WhatsApp">
             <img src="../multimedia/ico_1.png" alt="Icono de WhatsApp">
         </a>
 
         <!-- Correo electronico -->
-        <a href="../web/contacto.html#contacto" class="boton-flotante correo"
-            aria-label="Contactar por correo electrónico" title="Correo electrónico">✉</a>
+        <a href="mailto:ejemplo@correo.com" class="boton-flotante correo" aria-label="Contactar por correo electrónico" title="Correo electrónico">
+            ✉
+        </a>
 
     </div>
 
@@ -62,15 +63,25 @@
             <span>El Niño Feliz</span>
         </a>
 
-        <nav>
+        <nav class="navegacion">
 
-            <ul class="menu-principal">
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="../web/instalaciones.html">Instalaciones</a></li>
-                <li><a href="../web/celebraciones.html">Celebraciones</a></li>
-                <li><a href="../web/contacto.html" class="activo">Contacto</a></li>
-                <li><a href="../web/planes.html" class="enlace-resaltar">Planes y tarifas</a></li>
-            </ul>
+            <details class="menu-movil">
+
+                <summary aria-label="Abrir menú de navegación">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </summary>
+
+                <ul class="menu-principal">
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="../web/instalaciones.html">Instalaciones</a></li>
+                    <li><a href="../web/celebraciones.html">Celebraciones</a></li>
+                    <li><a href="../web/contacto.html" class="activo">Contacto</a></li>
+                    <li><a href="../web/planes.html" class="enlace-resaltar">Planes y tarifas</a></li>
+                </ul>
+
+            </details>
 
         </nav>
 
@@ -115,51 +126,59 @@
                 <p>Un espacio para jugar, compartir y crear buenos recuerdos.</p>
             </div>
 
+            
             <div class="footer-enlaces">
-                <h3>Navegación</h3>
-                <ul>
-                    <li><a href="../index.html">Inicio</a></li>
-                    <li><a href="../web/instalaciones.html">Instalaciones</a></li>
-                    <li><a href="../web/celebraciones.html">Celebraciones</a></li>
-                    <li><a href="../web/planes.html">Planes y tarifas</a></li>
-                    <li><a href="../web/contacto.html">Contacto</a></li>
-                </ul>
+                <details class="footer-desplegable">
+                    <summary>Navegación</summary>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="../web/instalaciones.html">Instalaciones</a></li>
+                        <li><a href="../web/celebraciones.html">Celebraciones</a></li>
+                        <li><a href="../web/contacto.html">Contacto</a></li>
+                        <li><a href="../web/planes.html">Planes y tarifas</a></li>
+                    </ul>
+                </details>
             </div>
 
             <div class="footer-contacto" id="contacto">
-                <h3>Contacto</h3>
-                <p>Calle San Sebastián, 8</p>
-                <p>Íllora, Granada</p>
-                <p class="flex"><img class="icono" src="../multimedia/ico_8.png" alt="icono teléfono">Teléfono:</p>
-                <p>+34 958293120</p>
-                <p>✉ Correo electrónico:</p>
-                <p>informacion@ninofeliz.com</p>
+                <details class="footer-desplegable">
+                    <summary>Contacto</summary>
+                    <div>
+                        <p>Calle San Sebastián, 8</p>
+                        <p>Íllora, Granada</p>
+                        <a href="tel:+34600000000"><p class="flex"><img class="icono" src="../multimedia/ico_8.png" alt="icono teléfono">Teléfono:</p></a>
+                        <p>+34&nbsp;&nbsp;&nbsp;958 29 31 20</p>
+                        <a href="mailto:ejemplo@correo.com"><p>✉ Correo electrónico:</p></a>
+                        <p>informacion@ninofeliz.com</p>
+                    </div>
+                </details>
             </div>
-
 
             <div class="footer-legal">
-                <h3>Información legal</h3>
-                <ul>
-                    <li><a href="../web/aviso_legal.html">Aviso legal</a></li>
-                    <li><a href="../web/cookies.html">Política de cookies</a></li>
-                    <li><a href="../web/privacidad.html">Aviso de privacidad</a></li>
-                    <li><a href="../web/consentimiento.html">Acta de consentimiento</a></li>
-                </ul>
+                <details class="footer-desplegable">
+                    <summary>Información legal</summary>
+                    <ul>
+                        <li><a href="../web/aviso_legal.html">Aviso legal</a></li>
+                        <li><a href="../web/cookies.html">Política de cookies</a></li>
+                        <li><a href="../web/privacidad.html">Aviso de privacidad</a></li>
+                        <li><a href="../web/consentimiento.html">Acta de consentimiento</a></li>
+                    </ul>
+                </details>
             </div>
 
-
-
             <div class="footer-redes">
-                <h3>Síguenos</h3>
-                <ul>
-                    <li><a class="flex" href="https://x.com/" aria-label="Twitter"><img class="icono" src="../multimedia/ico_2.png" alt="icono twitter">Twitter</a></li>
-                    <li><a class="flex" href="https://www.facebook.com/" aria-label="Facebook"><img class="icono" src="../multimedia/ico_3.png" alt="icono facebook">Facebook</a></li>
-                    <li><a class="flex" href="https://www.instagram.com/" aria-label="Instagram"><img class="icono" src="../multimedia/ico_4.png" alt="icono instagram">Instagram</a></li>
-                    <li><a class="flex" href="https://www.tiktok.com/es/" aria-label="TikTok"><img class="icono" src="../multimedia/ico_5.webp" alt="icono tiktok">TikTok</a></li>
-                    <li><a class="flex" href="https://www.youtube.com/" aria-label="YouTube"><img class="icono" src="../multimedia/ico_6.png" alt="icono youtube">YouTube</a></li>
-                    <li><a class="flex" href="https://es.pinterest.com/" aria-label="Pinterest"><img class="icono" src="../multimedia/ico_7.png" alt="icono pinterest">Pinterest</a></li>
-                </ul>
-            </div>  
+                <details class="footer-desplegable">
+                    <summary>Síguenos</summary>
+                    <ul>
+                        <li><a class="flex" href="https://x.com/" aria-label="Twitter"><img class="icono" src="../multimedia/ico_2.png" alt="icono twitter">Twitter</a></li>
+                        <li><a class="flex" href="https://www.facebook.com/" aria-label="Facebook"><img class="icono" src="../multimedia/ico_3.png" alt="icono facebook">Facebook</a></li>
+                        <li><a class="flex" href="https://www.instagram.com/" aria-label="Instagram"><img class="icono" src="../multimedia/ico_4.png" alt="icono instagram">Instagram</a></li>
+                        <li><a class="flex" href="https://www.tiktok.com/es/" aria-label="TikTok"><img class="icono" src="../multimedia/ico_5.webp" alt="icono tiktok">TikTok</a></li>
+                        <li><a class="flex" href="https://www.youtube.com/" aria-label="YouTube"><img class="icono" src="../multimedia/ico_6.png" alt="icono youtube">YouTube</a></li>
+                        <li><a class="flex" href="https://es.pinterest.com/" aria-label="Pinterest"><img class="icono" src="../multimedia/ico_7.png" alt="icono pinterest">Pinterest</a></li>
+                    </ul>
+                </details>
+            </div>
 
         </div>
 
