@@ -424,3 +424,216 @@ footer a:hover {
 
     border-top: 1px solid var(--Linea_pie);
 }
+
+/* **************************************************************************************************** */
+/* ========================================= */
+/* RESPONSIVE - ELEMENTOS GENERALES          */
+/* ========================================= */
+
+
+/* Desplegables del footer */
+.footer-desplegable > summary {
+    display: block;
+    margin-bottom: 15px;
+
+    color: var(--Acento);
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+
+    list-style: none;
+    cursor: pointer;
+}
+
+.footer-desplegable > summary::-webkit-details-marker {
+    display: none;
+}
+
+.footer-desplegable > summary::marker {
+    content: "";
+}
+
+.footer-desplegable a {
+    color: var(--Texto_blanco);
+    text-decoration: none;
+    transition: var(--Transicion_1);
+}
+
+.footer-desplegable a:hover {
+    color: var(--Acento);
+}
+
+
+/* Menú hamburguesa */
+.menu-movil > summary {
+    display: none;
+    cursor: pointer;
+    list-style: none;
+}
+
+.menu-movil > summary::-webkit-details-marker {
+    display: none;
+}
+
+.menu-movil > summary span {
+    display: block;
+
+    width: 26px;
+    height: 3px;
+
+    margin: 5px;
+
+    border-radius: 3px;
+    background-color: var(--Texto_principal);
+}
+
+
+/* Escritorio */
+@media (min-width: 651px) {
+
+    /* El menú y el footer se muestran desplegados */
+    .menu-movil > summary,
+    .footer-desplegable > summary {
+        pointer-events: none;
+        cursor: default;
+    }
+
+}
+
+
+/* Tablet */
+@media (max-width: 1000px) {
+
+    /* Cabecera */
+    header {
+        gap: 15px;
+    }
+
+    .titulo span {
+        font-size: 1.5rem;
+    }
+
+    .menu-principal {
+        gap: 3px;
+    }
+
+    .menu-principal a {
+        padding: 8px 10px;
+        font-size: 0.9rem;
+    }
+
+    /* Footer */
+    .contenido-footer {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+/* Móvil */
+@media (max-width: 650px) {
+
+    /* Cabecera */
+    header {
+        padding: 12px 5%;
+        flex-wrap: wrap;
+    }
+
+    .titulo img {
+        width: 43px;
+        height: 43px;
+    }
+
+    .titulo span {
+        font-size: 1.35rem;
+    }
+
+    .navegacion {
+        margin-left: auto;
+    }
+
+    /* Botón hamburguesa */
+    .menu-movil > summary {
+        display: block;
+        padding: 5px;
+    }
+
+    /* Menú desplegable */
+    .menu-principal {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        padding: 15px 5%;
+        gap: 8px;
+
+        background-color: var(--HeaderColor);
+        box-shadow: var(--Sombra_2);
+    }
+
+    .menu-principal a {
+        display: block;
+        padding: 12px;
+        text-align: center;
+    }
+
+    /* Footer */
+    .contenido-footer {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .footer-desplegable {
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--Linea_pie);
+    }
+
+    .footer-desplegable > summary {
+        position: relative;
+        padding-right: 25px;
+        margin-bottom: 0;
+    }
+
+    .footer-desplegable > summary::after {
+        content: "+";
+
+        position: absolute;
+        right: 5px;
+
+        font-family: 'Nunito', sans-serif;
+        font-size: 1.4rem;
+    }
+
+    .footer-desplegable[open] > summary::after {
+        content: "−";
+    }
+
+    .footer-desplegable ul,
+    .footer-desplegable div {
+        padding-top: 12px;
+    }
+
+    /* Botones flotantes */
+    .botones-flotantes {
+        right: 12px;
+        bottom: 12px;
+        gap: 7px;
+    }
+
+    .boton-flotante,
+    #btn-scroll-top {
+        width: 42px;
+        height: 42px;
+    }
+
+    .boton-flotante.whatsapp img {
+        width: 1.4rem;
+        height: 1.4rem;
+    }
+
+}

@@ -122,3 +122,37 @@ carrusel.addEventListener("mouseleave", iniciarCarrusel);
 
 mostrarDiapositiva(0);
 iniciarCarrusel();
+
+
+
+
+
+
+// Adaptación de menús para móviles
+document.addEventListener("DOMContentLoaded", () => {
+
+    const menuMovil = document.querySelector(".menu-movil");
+    const footerDesplegables = document.querySelectorAll(".footer-desplegable");
+    const anchoMovil = window.matchMedia("(max-width: 650px)");
+
+    function adaptarMenus(esMovil) {
+
+        if (menuMovil) {
+            menuMovil.open = !esMovil;
+        }
+
+        footerDesplegables.forEach(menu => {
+            menu.open = !esMovil;
+        });
+
+    }
+
+    // Establecer el estado inicial
+    adaptarMenus(anchoMovil.matches);
+
+    // Cambiar el estado solamente al cruzar el breakpoint
+    anchoMovil.addEventListener("change", (evento) => {
+        adaptarMenus(evento.matches);
+    });
+
+});

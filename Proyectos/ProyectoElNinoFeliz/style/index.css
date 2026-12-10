@@ -468,3 +468,192 @@
     background-color: var(--Accion);
     transform: scale(1.25);
 }
+
+
+
+/* **************************************************************************************************** */
+/* ========================================= */
+/* RESPONSIVE - PAGINA DE INICIO             */
+/* ========================================= */
+
+
+/* Tablet */
+@media (max-width: 1000px) {
+
+    /* Tarjetas de ventajas */
+    .contenedor-ventajas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+}
+
+
+/* Tablet estrecha y móvil */
+@media (max-width: 800px) {
+
+    /* Presentación: texto arriba y vídeo debajo */
+    .presentacion {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+        min-width: 0;
+    }
+
+    .contenido-presentacion,
+    .espacio-media {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Vídeo */
+    .espacio-media {
+        min-height: 0;
+        aspect-ratio: 16 / 9;
+    }
+
+    .espacio-media video {
+        display: block;
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        object-fit: cover;
+    }
+
+    /* Ubicación y FAQ */
+    .contenedor-informacion {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 35px;
+    }
+
+    .bloque-informacion {
+        width: 100%;
+        min-width: 0;
+    }
+
+}
+
+
+/* Móvil */
+@media (max-width: 650px) {
+
+    /* Presentación */
+    .presentacion {
+        width: 92%;
+        padding: 25px 20px;
+        margin: 25px auto 45px;
+        gap: 25px;
+    }
+
+    .contenido-presentacion h1 {
+        font-size: 2rem;
+    }
+
+    /* Vídeo */
+    .espacio-media {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+    }
+
+    .espacio-media video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* Secciones */
+    .seccion {
+        width: 92%;
+        margin: 45px auto;
+    }
+
+    .encabezado-seccion h2 {
+        font-size: 1.8rem;
+    }
+
+    /* Tarjetas de ventajas */
+    .seccion-destacada {
+        padding: 45px 4%;
+    }
+
+    .contenedor-ventajas {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    /* Carrusel */
+    .carrusel {
+        width: 100%;
+        height: 280px;
+        min-width: 0;
+    }
+
+    .carrusel-contenido {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .diapositiva {
+        min-width: 0;
+    }
+
+    .diapositiva img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .informacion-diapositiva {
+        padding: 25px 18px 18px;
+    }
+
+    .informacion-diapositiva h3 {
+        font-size: 1.4rem;
+    }
+
+    /* Mapa */
+    .espacio-mapa {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .espacio-mapa iframe {
+        width: 100%;
+        height: 250px;
+    }
+
+    /* Preguntas frecuentes */
+    .lista-preguntas {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Llamada a la reserva */
+    .llamada-reserva {
+        width: 92%;
+        margin: 50px auto;
+        padding: 40px 20px;
+    }
+
+    .llamada-reserva h2 {
+        font-size: 1.7rem;
+    }
+
+}
+
+
+/* Móviles estrechos */
+@media (max-width: 400px) {
+
+    .contenido-presentacion h1 {
+        font-size: 1.8rem;
+    }
+
+    .encabezado-seccion h2 {
+        font-size: 1.6rem;
+    }
+
+    .llamada-reserva h2 {
+        font-size: 1.5rem;
+    }
+
+}
