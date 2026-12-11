@@ -1,0 +1,10 @@
+.titulo{
+    width: 300px;
+    font-weight: 400 !important;
+}
+.imagen_galeria{
+    height: 300px;
+}
+input, textarea{
+    border-radius: 12px !important;
+}
