@@ -1,0 +1,396 @@
+/* Generales */
+.normas-main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 60px auto 80px;
+    color: var(--Texto_principal);
+}
+
+.normas-seccion {
+    margin-bottom: 60px;
+}
+
+.normas-titulo-seccion {
+    display: flex;
+    align-items: center;
+
+    margin-bottom: 28px;
+}
+
+.normas-titulo-seccion h2 {
+    margin-bottom: 5px;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.8rem;
+    line-height: 1.25;
+
+    color: var(--Texto_principal);
+}
+
+.normas-titulo-seccion p {
+    color: var(--Texto_secundario);
+    line-height: 1.5;
+}
+
+
+/* Cabecera */
+.normas-cabecera {
+    max-width: 850px;
+    margin: 0 auto 55px;
+    padding: 45px 35px;
+
+    text-align: center;
+
+    background: var(--Gradiante_presentacion);
+    border: 1px solid var(--Color_borde);
+    border-radius: var(--Radio);
+
+    box-shadow: var(--Sombra_1);
+}
+
+.normas-cabecera h1 {
+    margin-bottom: 18px;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    line-height: 1.15;
+
+    color: var(--Texto_principal);
+}
+
+.normas-cabecera p {
+    max-width: 720px;
+    margin: 0 auto;
+
+    color: var(--Texto_secundario);
+    font-size: 1.08rem;
+    line-height: 1.8;
+}
+
+
+/* Tarjetas */
+.normas-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.norma-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+
+    padding: 25px;
+
+    background: var(--Tarjetas);
+    border: 1px solid var(--Color_borde);
+    border-radius: var(--Radio);
+
+    box-shadow: var(--Sombra_1);
+
+    transition: transform var(--Transicion_1),
+                box-shadow var(--Transicion_1);
+}
+
+.norma-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--Sombra_2);
+}
+
+.norma-icono {
+    flex-shrink: 0;
+
+    font-size: 2rem;
+    line-height: 1.3;
+}
+
+.norma-card h3 {
+    margin-bottom: 10px;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.3rem;
+    line-height: 1.3;
+}
+
+.norma-card p {
+    color: var(--Texto_secundario);
+    line-height: 1.7;
+}
+
+
+/* Instalaciones */
+.normas-panel {
+    padding: 30px;
+
+    background: var(--Tarjetas);
+    border: 1px solid var(--Color_borde);
+    border-radius: var(--Radio);
+
+    box-shadow: var(--Sombra_1);
+}
+
+.normas-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.normas-lista li {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+
+    color: var(--Texto_secundario);
+    line-height: 1.7;
+}
+
+.normas-lista strong {
+    color: var(--Texto_principal);
+}
+
+.normas-check {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 27px;
+    height: 27px;
+
+    color: var(--Texto_blanco);
+    background: var(--Color_primario);
+
+    border-radius: 50%;
+
+    font-weight: 800;
+}
+
+
+
+/* Celebraciones */
+.normas-celebraciones {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.normas-celebracion-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+
+    padding: 23px;
+
+    background: var(--Tarjetas);
+    border: 1px solid var(--Color_borde);
+    border-radius: var(--Radio);
+
+    box-shadow: var(--Sombra_1);
+
+    transition: transform var(--Transicion_1),
+                box-shadow var(--Transicion_1);
+}
+
+.normas-celebracion-item:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--Sombra_2);
+}
+
+.normas-celebracion-icono {
+    flex-shrink: 0;
+
+    font-size: 2rem;
+    line-height: 1.3;
+}
+
+.normas-celebracion-item h3 {
+    margin-bottom: 7px;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.3;
+}
+
+.normas-celebracion-item p {
+    color: var(--Texto_secundario);
+    line-height: 1.65;
+}
+
+
+
+/* Seguridad */
+.normas-seguridad-contenido {
+    width: 100%;
+}
+
+.normas-seguridad-contenido .normas-panel {
+    width: 100%;
+}
+
+
+/* Final */
+.normas-final {
+    padding: 45px 30px;
+    margin-top: 65px;
+
+    text-align: center;
+
+    background: var(--Gradiante_presentacion);
+    border: 1px solid var(--Color_borde);
+    border-radius: var(--Radio);
+
+    box-shadow: var(--Sombra_1);
+}
+
+.normas-final h2 {
+    max-width: 700px;
+    margin: 0 auto 15px;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    line-height: 1.3;
+}
+
+.normas-final p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+
+    color: var(--Texto_secundario);
+    line-height: 1.7;
+}
+
+.normas-final-botones {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.normas-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 48px;
+    padding: 12px 24px;
+
+    border-radius: 30px;
+
+    font-weight: 800;
+    text-decoration: none;
+
+    transition: transform var(--Transicion_1),
+                box-shadow var(--Transicion_1);
+}
+
+.normas-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--Sombra_2);
+}
+
+.normas-btn-principal {
+    color: var(--Texto_blanco);
+    background: var(--Accion);
+}
+
+.normas-btn-secundario {
+    color: var(--Texto_principal);
+    background: var(--Tarjetas);
+    border: 1px solid var(--Color_borde);
+}
+
+
+/* Tablets */
+@media (max-width: 1000px) {
+
+    .normas-grid,
+    .normas-celebraciones {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* Moviles */
+@media (max-width: 650px) {
+
+    .normas-main {
+        width: 92%;
+        margin: 35px auto 55px;
+    }
+
+    .normas-cabecera {
+        padding: 32px 22px;
+        margin-bottom: 40px;
+    }
+
+    .normas-cabecera p {
+        font-size: 1rem;
+    }
+
+    .normas-seccion {
+        margin-bottom: 45px;
+    }
+
+    .normas-titulo-seccion {
+        margin-bottom: 22px;
+    }
+
+    .normas-titulo-seccion h2 {
+        font-size: 1.4rem;
+    }
+
+    .normas-titulo-seccion p {
+        font-size: 0.9rem;
+    }
+
+    .normas-grid,
+    .normas-celebraciones {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .norma-card,
+    .normas-celebracion-item {
+        gap: 14px;
+        padding: 20px;
+    }
+
+    .norma-icono,
+    .normas-celebracion-icono {
+        font-size: 1.7rem;
+    }
+
+    .normas-panel {
+        padding: 22px;
+    }
+
+    .normas-lista {
+        gap: 18px;
+    }
+
+    .normas-lista li {
+        gap: 10px;
+        font-size: 0.95rem;
+    }
+
+    .normas-final {
+        padding: 35px 20px;
+        margin-top: 45px;
+    }
+
+    .normas-final-botones {
+        flex-direction: column;
+    }
+
+    .normas-btn {
+        width: 100%;
+    }
+
+}
