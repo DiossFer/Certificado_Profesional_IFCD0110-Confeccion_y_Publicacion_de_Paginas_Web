@@ -1,0 +1,375 @@
+.celebraciones-main {
+    width: 90%;
+    max-width: 1150px;
+    margin: 60px auto 80px;
+
+    color: var(--Texto_principal);
+}
+
+
+/* Cabecera */
+.celebraciones-cabecera {
+    max-width: 900px;
+    margin: 0 auto 55px;
+    padding: 45px 35px;
+
+    text-align: center;
+
+    background: var(--Gradiante_presentacion);
+    border: 1px solid var(--Color_borde);
+    border-radius: var(--Radio);
+
+    box-shadow: var(--Sombra_1);
+}
+
+.celebraciones-etiqueta {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 7px 16px;
+
+    color: var(--Texto_principal);
+    background: var(--Color_tarjeta_3);
+
+    border-radius: 30px;
+
+    font-size: 0.85rem;
+    font-weight: 800;
+}
+
+.celebraciones-cabecera h1 {
+    margin-bottom: 18px;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: clamp(2rem, 5vw, 3.1rem);
+    line-height: 1.15;
+}
+
+.celebraciones-cabecera p {
+    max-width: 720px;
+    margin: 0 auto;
+
+    color: var(--Texto_secundario);
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+
+/* Titulo */
+.celebraciones-titulo {
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+.celebraciones-titulo h2 {
+    margin-bottom: 8px;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.9rem;
+}
+
+.celebraciones-titulo p {
+    color: var(--Texto_secundario);
+    line-height: 1.6;
+}
+
+
+/* Celebraciones */
+.celebraciones-tipos {
+    margin-bottom: 60px;
+}
+
+.celebraciones-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.celebracion-card {
+    overflow: hidden;
+
+    background: var(--Tarjetas);
+    border: 1px solid var(--Color_borde);
+    border-radius: var(--Radio);
+
+    box-shadow: var(--Sombra_1);
+
+    transition: transform var(--Transicion_1),
+                box-shadow var(--Transicion_1);
+}
+
+.celebracion-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--Sombra_2);
+}
+
+.celebracion-card img {
+    display: block;
+
+    width: 100%;
+    height: 210px;
+
+    object-fit: cover;
+}
+
+.celebracion-card-contenido {
+    padding: 22px;
+}
+
+.celebracion-card h3 {
+    margin-bottom: 10px;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.35rem;
+}
+
+.celebracion-card p {
+    margin: 0;
+
+    color: var(--Texto_secundario);
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+
+/* Actividades */
+
+.celebraciones-actividades {
+    margin-bottom: 60px;
+}
+
+.actividades-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.actividad-card {
+    display: flex;
+    align-items: stretch;
+    overflow: hidden;
+
+    background: var(--Tarjetas);
+    border: 1px solid var(--Color_borde);
+    border-radius: var(--Radio);
+
+    box-shadow: var(--Sombra_1);
+
+    transition: transform var(--Transicion_1),
+                box-shadow var(--Transicion_1);
+}
+
+.actividad-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--Sombra_2);
+}
+
+.actividad-card img {
+    display: block;
+
+    width: 40%;
+    min-height: 175px;
+
+    object-fit: cover;
+}
+
+.actividad-contenido {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 20px;
+}
+
+.actividad-contenido h3 {
+    margin-bottom: 9px;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.25rem;
+}
+
+.actividad-contenido p {
+    margin: 0;
+
+    color: var(--Texto_secundario);
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+
+/* Organizacion */
+.celebraciones-organizacion {
+    margin-bottom: 55px;
+    padding: 30px;
+
+    background: var(--Fondo_destacado);
+    border: 1px solid var(--Color_borde);
+    border-radius: var(--Radio);
+}
+
+.celebraciones-organizacion h2 {
+    margin-bottom: 15px;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.7rem;
+}
+
+.celebraciones-organizacion p {
+    margin-bottom: 12px;
+
+    color: var(--Texto_secundario);
+    line-height: 1.7;
+}
+
+.celebraciones-organizacion p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* Cierre */
+.celebraciones-final {
+    padding: 45px 30px;
+
+    text-align: center;
+
+    background: var(--Gradiante_presentacion);
+    border: 1px solid var(--Color_borde);
+    border-radius: var(--Radio);
+
+    box-shadow: var(--Sombra_1);
+}
+
+.celebraciones-final h2 {
+    margin-bottom: 14px;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+}
+
+.celebraciones-final p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+
+    color: var(--Texto_secundario);
+    line-height: 1.7;
+}
+
+.celebraciones-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 48px;
+    padding: 12px 25px;
+
+    color: var(--Texto_blanco);
+    background: var(--Accion);
+
+    border-radius: 30px;
+
+    font-weight: 800;
+    text-decoration: none;
+
+    transition: transform var(--Transicion_1),
+                box-shadow var(--Transicion_1);
+}
+
+.celebraciones-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--Sombra_3);
+}
+
+
+
+/* Tablet */
+@media (max-width: 1000px) {
+
+    .celebraciones-grid {
+        gap: 18px;
+    }
+
+    .celebracion-card img {
+        height: 175px;
+    }
+
+    .celebracion-card-contenido {
+        padding: 18px;
+    }
+
+    .actividad-card img {
+        width: 38%;
+    }
+
+    .actividad-contenido {
+        padding: 16px;
+    }
+
+}
+
+/* Móvil */
+@media (max-width: 650px) {
+
+    .celebraciones-main {
+        width: 92%;
+        margin: 35px auto 55px;
+    }
+
+    .celebraciones-cabecera {
+        padding: 32px 22px;
+        margin-bottom: 40px;
+    }
+
+    .celebraciones-cabecera p {
+        font-size: 0.98rem;
+    }
+
+    .celebraciones-titulo h2 {
+        font-size: 1.6rem;
+    }
+
+    .celebraciones-tipos,
+    .celebraciones-actividades {
+        margin-bottom: 45px;
+    }
+
+    .celebraciones-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .celebracion-card img {
+        height: 220px;
+    }
+
+    .actividades-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .actividad-card img {
+        width: 38%;
+        min-height: 160px;
+    }
+
+    .actividad-contenido {
+        padding: 16px;
+    }
+
+    .celebraciones-organizacion {
+        margin-bottom: 40px;
+        padding: 23px;
+    }
+
+    .celebraciones-organizacion h2 {
+        font-size: 1.45rem;
+    }
+
+    .celebraciones-final {
+        padding: 35px 20px;
+    }
+
+    .celebraciones-btn {
+        width: 100%;
+    }
+
+}
+

@@ -1,0 +1,142 @@
+/* Presentacion */
+.presentacion-personal {
+    width: 90%;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 45px;
+    text-align: center;
+    background: var(--Gradiante_presentacion);
+    border-radius: var(--Radio);
+    box-shadow: var(--Sombra_1);
+}
+
+.presentacion-personal .etiqueta {
+    margin-bottom: 12px;
+}
+
+.presentacion-personal h1 {
+    font-size: 2.5rem;
+    margin-bottom: 18px;
+}
+
+.presentacion-personal p:last-child {
+    max-width: 750px;
+    margin: 0 auto;
+    color: var(--Texto_secundario);
+}
+
+/* Distribucion de las tarjetas */
+.tarjetas-personal,
+.tarjetas-personajes {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* Tarjetas */
+.tarjeta-personal,
+.tarjeta-personaje {
+    overflow: hidden;
+    background-color: var(--Tarjetas);
+    border-radius: var(--Radio);
+    box-shadow: var(--Sombra_1);
+    text-align: center;
+    transition: var(--Transicion_1);
+}
+
+.tarjeta-personal:hover,
+.tarjeta-personaje:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--Sombra_2);
+}
+
+/* Imagenes */
+.tarjeta-personal img,
+.tarjeta-personaje img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Contenido de las tarjetas */
+.contenido-tarjeta {
+    padding: 18px 12px;
+}
+
+.contenido-tarjeta h3 {
+    margin-bottom: 5px;
+    font-size: 1.25rem;
+}
+
+.contenido-tarjeta p {
+    color: var(--Texto_secundario);
+    font-size: 0.95rem;
+}
+
+/* Coordinador */
+.coordinador {
+    border: 2px solid var(--Color_primario);
+}
+
+.coordinador .contenido-tarjeta {
+    background-color: var(--Color_tarjeta_1);
+}
+
+/* Colores de los personajes */
+.tarjeta-personaje:nth-child(4n + 1) {
+    background-color: var(--Color_tarjeta_1);
+}
+
+.tarjeta-personaje:nth-child(4n + 2) {
+    background-color: var(--Color_tarjeta_2);
+}
+
+.tarjeta-personaje:nth-child(4n + 3) {
+    background-color: var(--Color_tarjeta_3);
+}
+
+.tarjeta-personaje:nth-child(4n + 4) {
+    background-color: var(--Color_tarjeta_4);
+}
+
+
+/* Tablet */
+@media (max-width: 1000px) {
+    .tarjetas-personal,
+    .tarjetas-personajes {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Movil */
+
+@media (max-width: 650px) {
+    .presentacion-personal {
+        margin: 35px auto;
+        padding: 30px 20px;
+    }
+
+    .presentacion-personal h1 {
+        font-size: 2rem;
+    }
+
+    .tarjetas-personal,
+    .tarjetas-personajes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .tarjeta-personal img,
+    .tarjeta-personaje img {
+        height: 160px;
+    }
+
+    .contenido-tarjeta {
+        padding: 14px 8px;
+    }
+
+    .contenido-tarjeta h3 {
+        font-size: 1.1rem;
+    }
+}
