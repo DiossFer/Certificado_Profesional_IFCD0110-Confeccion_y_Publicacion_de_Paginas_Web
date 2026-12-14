@@ -5,9 +5,6 @@
     color: var(--Texto_principal);
 }
 
-
-
-
 .alimentacion-cabecera {
     max-width: 900px;
     margin: 0 auto 55px;
@@ -61,7 +58,6 @@
     color: var(--Color_primario);
 }
 
-
 .alimentacion-intro {
     margin-bottom: 30px;
     text-align: center;
@@ -79,17 +75,13 @@
     line-height: 1.6;
 }
 
-
-
 .alimentacion-menus {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
 }
 
-
 /* Tarjetas */
-
 .menu-card {
     display: flex;
     flex-direction: column;
@@ -101,8 +93,7 @@
 
     box-shadow: var(--Sombra_1);
 
-    transition: transform var(--Transicion_1),
-                box-shadow var(--Transicion_1);
+    transition: transform var(--Transicion_1), box-shadow var(--Transicion_1);
 }
 
 .menu-card:hover {
@@ -152,7 +143,6 @@
 
 
 /* Contenido */
-
 .menu-card-contenido {
     display: flex;
     flex-direction: column;
@@ -238,7 +228,7 @@
 }
 
 
-/* tarjetas */
+/* Pie tarjetas */
 .menu-card-pie {
     padding: 15px 20px;
 
@@ -254,9 +244,7 @@
     font-weight: 800;
 }
 
-
 /* Cierre */
-
 .alimentacion-final {
     margin-top: 55px;
     padding: 45px 30px;
@@ -301,16 +289,13 @@
     font-weight: 800;
     text-decoration: none;
 
-    transition: transform var(--Transicion_1),
-                box-shadow var(--Transicion_1);
+    transition: transform var(--Transicion_1), box-shadow var(--Transicion_1);
 }
 
 .alimentacion-btn:hover {
     transform: translateY(-3px);
     box-shadow: var(--Sombra_3);
 }
-
-
 
 /* Tablet */
 @media (max-width: 1000px) {
@@ -328,7 +313,6 @@
     }
 
 }
-
 
 /* Movil */
 @media (max-width: 650px) {

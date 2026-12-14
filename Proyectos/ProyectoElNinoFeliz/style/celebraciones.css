@@ -93,8 +93,7 @@
 
     box-shadow: var(--Sombra_1);
 
-    transition: transform var(--Transicion_1),
-                box-shadow var(--Transicion_1);
+    transition: transform var(--Transicion_1), box-shadow var(--Transicion_1);
 }
 
 .celebracion-card:hover {
@@ -132,7 +131,6 @@
 
 
 /* Actividades */
-
 .celebraciones-actividades {
     margin-bottom: 60px;
 }
@@ -154,8 +152,7 @@
 
     box-shadow: var(--Sombra_1);
 
-    transition: transform var(--Transicion_1),
-                box-shadow var(--Transicion_1);
+    transition: transform var(--Transicion_1), box-shadow var(--Transicion_1);
 }
 
 .actividad-card:hover {
@@ -269,16 +266,13 @@
     font-weight: 800;
     text-decoration: none;
 
-    transition: transform var(--Transicion_1),
-                box-shadow var(--Transicion_1);
+    transition: transform var(--Transicion_1), box-shadow var(--Transicion_1);
 }
 
 .celebraciones-btn:hover {
     transform: translateY(-3px);
     box-shadow: var(--Sombra_3);
 }
-
-
 
 /* Tablet */
 @media (max-width: 1000px) {
@@ -326,7 +320,10 @@
         font-size: 1.6rem;
     }
 
-    .celebraciones-tipos,
+    .celebraciones-tipos{
+        margin-bottom: 45px;
+    }
+
     .celebraciones-actividades {
         margin-bottom: 45px;
     }
