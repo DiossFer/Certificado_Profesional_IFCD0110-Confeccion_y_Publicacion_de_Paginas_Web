@@ -14,6 +14,7 @@
     <title>El Niño Feliz</title>
 
     <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/planes.css">
 
     <!-- Tipografías -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -89,31 +90,593 @@
 
 
     <!-- Main -->
-    <main>
+    <main class="planes-main">
 
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <p style="text-align: center;">TODO Planes</p>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
+        <!-- PRESENTACIÓN -->
+        <section class="planes-presentacion">
+
+            <p class="etiqueta">Tu celebración empieza aquí</p>
+
+            <h1>Preparamos una fiesta a tu medida</h1>
+
+            <p>
+                Elige cómo quieres celebrar, selecciona el menú y dinos
+                qué día te gustaría venir. Nosotros nos encargaremos
+                de ayudarte con el resto.
+            </p>
+
+        </section>
+
+
+        <form id="formulario-reserva" action="#" method="post">
+
+            <!-- PLANES -->
+            <section class="planes-seccion" id="planes-disponibles">
+
+                <div class="planes-encabezado">
+                    <div>
+                        <p class="etiqueta">Primer paso</p>
+                        <h2>¿Qué tipo de fiesta te apetece?</h2>
+                        <p>Escoge el plan que mejor encaje con vuestra celebración.</p>
+                    </div>
+                </div>
+
+
+                <div class="planes-grid">
+
+                    <!-- ESENCIAL -->
+                    <label class="plan-opcion">
+
+                        <input type="radio" name="plan" value="Esencial" required>
+
+                        <div class="plan-tarjeta plan-esencial">
+
+                            <span class="plan-icono">★</span>
+
+                            <h3>Esencial</h3>
+
+                            <p class="plan-descripcion">
+                                Una celebración sencilla para disfrutar
+                                jugando y compartiendo.
+                            </p>
+
+                            <p class="plan-duracion"><strong>2 horas incluidas</strong></p>
+
+                            <ul>
+                                <li>Zona de juegos y parque de bolas</li>
+                                <li>Mesas y sillas para los invitados</li>
+                                <li>Decoración básica</li>
+                            </ul>
+
+                            <span class="plan-precio">Desde 120 €</span>
+
+                            <span class="plan-seleccionar">Seleccionar plan</span>
+
+                        </div>
+
+                    </label>
+
+
+                    <!-- FIESTA -->
+                    <label class="plan-opcion">
+
+                        <input type="radio" name="plan" value="Fiesta">
+
+                        <div class="plan-tarjeta plan-fiesta">
+
+                            <span class="plan-icono">🎈</span>
+
+                            <h3>Fiesta</h3>
+
+                            <p class="plan-descripcion">
+                                Todo lo necesario para celebrar
+                                un cumpleaños lleno de alegría.
+                            </p>
+
+                            <p class="plan-duracion"><strong>4 horas incluidas</strong></p>
+
+                            <ul>
+                                <li>Zona de juegos y parque de bolas</li>
+                                <li>Menú Básico incluido</li>
+                                <li>Decoración temática</li>
+                                <li>1 personaje disfrazado</li>
+                            </ul>
+
+                            <span class="plan-precio">Desde 160 €</span>
+
+                            <span class="plan-seleccionar">Seleccionar plan</span>
+
+                        </div>
+
+                    </label>
+
+
+                    <!-- AVENTURA -->
+                    <label class="plan-opcion">
+
+                        <input type="radio" name="plan" value="Aventura">
+
+                        <div class="plan-tarjeta plan-aventura">
+
+                            <span class="plan-icono">🚀</span>
+
+                            <h3>Aventura</h3>
+
+                            <p class="plan-descripcion">
+                                Una fiesta con actividades para
+                                que la diversión no pare.
+                            </p>
+
+                            <p class="plan-duracion"><strong>6 horas incluidas</strong></p>
+
+                            <ul>
+                                <li>Acceso a las instalaciones</li>
+                                <li>Menú Básico incluido</li>
+                                <li>Maquillaje y disfraces</li>
+                                <li>1 personaje disfrazado</li>
+                            </ul>
+
+                            <span class="plan-precio">Desde 195 €</span>
+
+                            <span class="plan-seleccionar">Seleccionar plan</span>
+
+                        </div>
+
+                    </label>
+
+
+                    <!-- PREMIUM -->
+                    <label class="plan-opcion">
+
+                        <input type="radio" name="plan" value="Premium">
+
+                        <div class="plan-tarjeta plan-premium">
+
+                            <span class="plan-icono">👑</span>
+
+                            <h3>Premium</h3>
+
+                            <p class="plan-descripcion">
+                                Una experiencia completa para disfrutar
+                                de todo el día sin prisas.
+                            </p>
+
+                            <p class="plan-duracion"><strong>Día completo incluido</strong></p>
+
+                            <ul>
+                                <li>Acceso completo a las instalaciones</li>
+                                <li>Menú Premium incluido</li>
+                                <li>Decoración especial</li>
+                                <li>Maquillaje y disfraces</li>
+                                <li>2 personajes disfrazados</li>
+                                <li>Rincón de fotografías</li>
+                            </ul>
+
+                            <span class="plan-precio">Desde 240 €</span>
+
+                            <span class="plan-seleccionar">Seleccionar plan</span>
+
+                        </div>
+
+                    </label>
+
+                </div>
+
+                <p class="planes-nota">
+                    * Precios estimados, precio final tras la puesta en contacto.
+                </p>
+
+            </section>
+
+
+            <!-- MENÚS -->
+            <section class="planes-seccion seccion-menus">
+
+                <div class="planes-encabezado">
+
+                    <div>
+                        <p class="etiqueta">También hay que reponer fuerzas</p>
+                        <h2>Elige el menú</h2>
+                        <p>
+                            Completa la celebración con una de nuestras
+                            propuestas de alimentación.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="menus-grid">
+
+                    <label class="menu-opcion">
+
+                        <input type="radio" name="menu" value="Básico" required>
+
+                        <span class="menu-tarjeta menu-basico">
+
+                            <span class="menu-icono">🥪</span>
+
+                            <span class="menu-contenido">
+                                <strong>Menú Básico</strong>
+                                <small>Una opción sencilla para disfrutar de la merienda.</small>
+                            </span>
+
+                            <span class="menu-marca">Elegir</span>
+
+                        </span>
+
+                    </label>
+
+
+                    <label class="menu-opcion">
+
+                        <input type="radio" name="menu" value="Fiesta">
+
+                        <span class="menu-tarjeta menu-fiesta">
+
+                            <span class="menu-icono">🎂</span>
+
+                            <span class="menu-contenido">
+                                <strong>Menú Fiesta</strong>
+                                <small>Una propuesta pensada para acompañar el cumpleaños.</small>
+                            </span>
+
+                            <span class="menu-marca">Elegir</span>
+
+                        </span>
+
+                    </label>
+
+
+                    <label class="menu-opcion">
+
+                        <input type="radio" name="menu" value="Especial">
+
+                        <span class="menu-tarjeta menu-especial">
+
+                            <span class="menu-icono">🍓</span>
+
+                            <span class="menu-contenido">
+                                <strong>Menú Especial</strong>
+                                <small>Una alternativa diferente para la ocasión.</small>
+                            </span>
+
+                            <span class="menu-marca">Elegir</span>
+
+                        </span>
+
+                    </label>
+
+
+                    <label class="menu-opcion">
+
+                        <input type="radio" name="menu" value="Premium">
+
+                        <span class="menu-tarjeta menu-premium">
+
+                            <span class="menu-icono">🍰</span>
+
+                            <span class="menu-contenido">
+                                <strong>Menú Premium</strong>
+                                <small>Una propuesta más completa para la celebración.</small>
+                            </span>
+
+                            <span class="menu-marca">Elegir</span>
+
+                        </span>
+
+                    </label>
+
+                </div>
+
+                <a href="./alimentacion.html" class="enlace-menus">
+                    Consulta los menús completos →
+                </a>
+
+                <p class="planes-nota">
+                    Los planes Fiesta y Aventura incluyen el Menú Básico.
+                    El plan Premium incluye el Menú Premium. Puedes consultar
+                    las opciones disponibles y seleccionar la que prefieras.
+                </p>
+
+            </section>
+
+
+            <!-- FECHA Y HORARIOS -->
+            <section class="planes-seccion seccion-fecha">
+
+                <div class="planes-encabezado">
+
+                    <div>
+                        <p class="etiqueta">Vamos poniendo fecha</p>
+                        <h2>Elige el día y el horario</h2>
+                        <p>
+                            Selecciona la fecha y los horarios
+                            que te gustaría reservar.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="fecha-contenido">
+
+                    <!-- FECHA -->
+                    <div class="fecha-bloque">
+
+                        <div class="fecha-titulo">
+                            <span class="fecha-icono">📅</span>
+
+                            <div>
+                                <h3>¿Qué día tienes pensado?</h3>
+                                <p>Selecciona la fecha de tu celebración.</p>
+                            </div>
+                        </div>
+
+                        <input
+                            type="date"
+                            name="fecha"
+                            id="fecha-reserva"
+                            class="campo-fecha"
+                            required
+                        >
+
+                        <small class="texto-ayuda">
+                            La fecha seleccionada es una preferencia de solicitud.
+                        </small>
+
+                    </div>
+
+
+                    <!-- HORARIOS -->
+                    <div class="horarios-bloque">
+
+                        <div class="fecha-titulo">
+                            <span class="fecha-icono">🕒</span>
+
+                            <div>
+                                <h3>Selecciona los horarios</h3>
+                                <p>
+                                    Puedes marcar varios horarios para ampliar
+                                    la duración de tu celebración.
+                                </p>
+                            </div>
+                        </div>
+
+
+                        <div class="horarios-grid">
+
+                            <label class="horario-opcion">
+                                <input type="checkbox" name="horarios[]" value="10:00 - 12:00">
+                                <span class="horario-tarjeta">
+                                    <strong>10:00 – 12:00</strong>
+                                    <small><span></span> Disponible</small>
+                                </span>
+                            </label>
+
+
+                            <label class="horario-opcion">
+                                <input type="checkbox" name="horarios[]" value="12:00 - 14:00">
+                                <span class="horario-tarjeta">
+                                    <strong>12:00 – 14:00</strong>
+                                    <small><span></span> Disponible</small>
+                                </span>
+                            </label>
+
+
+                            <label class="horario-opcion">
+                                <input type="checkbox" name="horarios[]" value="14:00 - 16:00">
+                                <span class="horario-tarjeta">
+                                    <strong>14:00 – 16:00</strong>
+                                    <small><span></span> Disponible</small>
+                                </span>
+                            </label>
+
+
+                            <label class="horario-opcion">
+                                <input type="checkbox" name="horarios[]" value="16:00 - 18:00">
+                                <span class="horario-tarjeta">
+                                    <strong>16:00 – 18:00</strong>
+                                    <small><span></span> Disponible</small>
+                                </span>
+                            </label>
+
+
+                            <label class="horario-opcion">
+                                <input type="checkbox" name="horarios[]" value="18:00 - 20:00">
+                                <span class="horario-tarjeta">
+                                    <strong>18:00 – 20:00</strong>
+                                    <small><span></span> Disponible</small>
+                                </span>
+                            </label>
+
+
+                            <label class="horario-opcion">
+                                <input type="checkbox" name="horarios[]" value="20:00 - 22:00">
+                                <span class="horario-tarjeta">
+                                    <strong>20:00 – 22:00</strong>
+                                    <small><span></span> Disponible</small>
+                                </span>
+                            </label>
+
+                        </div>
+
+                        <p class="texto-ayuda">
+                            Cada horario tiene una duración de dos horas. Los horarios se muestran
+                            como disponibles a modo de demostración. Las horas adicionales
+                            a las incluidas en el plan elegido tendrán un suplemento.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ASISTENTES -->
+            <section class="planes-seccion seccion-asistentes">
+
+                <div class="planes-encabezado">
+
+                    <div>
+                        <p class="etiqueta">Que no falte nadie</p>
+                        <h2>¿Cuántos seréis?</h2>
+                        <p>
+                            Indica aproximadamente cuántos niños asistirán
+                            a la celebración.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="asistentes-contenido">
+
+                    <div class="asistentes-valor">
+                        <label for="numero-asistentes">Número de niños</label>
+                        <output id="valor-asistentes" for="numero-asistentes">15</output>
+                    </div>
+
+                    <input
+                        type="range"
+                        id="numero-asistentes"
+                        name="asistentes"
+                        min="1"
+                        max="40"
+                        value="15"
+                        oninput="document.getElementById('valor-asistentes').value = this.value"
+                    >
+
+                    <div class="asistentes-limites">
+                        <span>1 niño</span>
+                        <span>40 niños</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- DETALLES ADICIONALES -->
+            <section class="planes-seccion seccion-detalles">
+
+                <div class="planes-encabezado">
+
+                    <div>
+                        <p class="etiqueta">Cada celebración es diferente</p>
+                        <h2>¿Hay algo que debamos tener en cuenta?</h2>
+                        <p>
+                            Cuéntanos cualquier detalle que pueda ayudarnos
+                            a preparar mejor la celebración.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="detalles-contenido">
+
+                    <label for="observaciones">
+                        Comentarios, alergias, necesidades especiales,
+                        preferencias o cualquier otra indicación.
+                    </label>
+
+                    <textarea
+                        name="observaciones"
+                        id="observaciones"
+                        rows="4"
+                        placeholder="Por ejemplo: uno de los asistentes tiene alergia a los frutos secos..."
+                    ></textarea>
+
+                </div>
+
+            </section>
+
+
+            <!-- CONTACTO -->
+            <section class="planes-seccion seccion-contacto">
+
+                <div class="planes-encabezado">
+
+                    <div>
+                        <p class="etiqueta">Ya casi lo tenemos</p>
+                        <h2>¿A quién podemos contactar?</h2>
+                        <p>
+                            Déjanos tus datos para poder responderte
+                            y concretar los detalles de la solicitud.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="contacto-grid">
+
+                    <div class="contacto-campo">
+                        <label for="nombre">Nombre y apellidos</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Tu nombre"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="contacto-campo">
+                        <label for="telefono">Teléfono</label>
+                        <input
+                            type="tel"
+                            id="telefono"
+                            name="telefono"
+                            placeholder="Tu teléfono de contacto"
+                            autocomplete="tel"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="contacto-campo contacto-correo">
+                        <label for="correo">Correo electrónico</label>
+                        <input
+                            type="email"
+                            id="correo"
+                            name="correo"
+                            placeholder="ejemplo@correo.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+
+                <div class="reserva-final">
+
+                    <p>
+                        ¡Perfecto! Con estos datos podremos revisar
+                        tu solicitud y ponernos en contacto contigo.
+                    </p>
+
+                    <button type="submit" class="boton boton-principal">
+                        Solicitar celebración
+                    </button>
+
+                    <small>
+                        Tras la solicitud, nos pondremos en contacto contigo para la confirmacion y presupuesto final.
+                    </small>
+
+                </div>
+
+            </section>
+
+        </form>
 
     </main>
+
 
 
     <!-- Footer -->
