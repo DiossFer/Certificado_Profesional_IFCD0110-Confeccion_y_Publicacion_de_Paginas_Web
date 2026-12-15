@@ -1,38 +1,272 @@
 /* Variables */
 :root {
---Fondo: #0D1126;
---Fondo_gradiante: linear-gradient(135deg, #0D1126 0%, #1A2142 35%, #1A215A 100%);
---Tarjetas: #1A2142;
 
---Color_primario: 	#202747;
---Color_secundario: #7B42F6;
+    /* Fondos */
+    --Fondo: #eaf6ff;
+    --Tarjetas: #1D3155;
 
---Accion: #E040FB;
---Acento: rgb(255, 224, 130);
---Texto_principal: #F4F6FF;
---Texto_secundario: #9BA6D1;
+    /* Colores */
+    --Color_primario: #A9D6ED;
+    --Color_secundario: #6CA6C9;
+    --Accion: #C65D68;
+    --Acento: #D8B978;
 
---HeaderColor: rgba(23, 26, 56, 0.95);
---FooterColor: rgba(23, 26, 56, 0.95);
+    /* Textos */
+    --Texto_principal: #1D3155;
+    --Texto_secundario: #526985;
+    --Texto_blanco: #ffffff;
 
-
---shadow_1: 0 3px 15px rgba(255, 224, 130, 1);
---shadow_2: 0 3px 15px rgba(123, 66, 246, 0.7);
---Sombra: 0 8px 25px rgba(0, 0, 0, 0.3);
-
---Radio: 12px;
---Transicion: 0.3s;
+    /* Sombras y bordes */
+    --Sombra: 0 8px 25px rgba(0, 0, 0, 0.12);
+    --Color_borde: rgba(29, 49, 85, 0.15);
+    --Radio: 12px;
+    --Transicion: 0.3s;
 }
 
 /* Generales */
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body {
+    min-height: 100vh;
     font-family: Arial, sans-serif;
+    background: var(--Fondo);
+    color: var(--Texto_principal);
 }
 
 
+/*Contenedor principal*/
+.contenedor {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+}
 
+
+/* Copos de nieve */
+.copo {
+    position: absolute;
+    height: auto;
+    opacity: 0.8;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.copo-1 {
+    top: 5%;
+    left: 8%;
+    width: 90px;
+}
+
+.copo-2 {
+    top: 12%;
+    right: 12%;
+    width: 65px;
+}
+
+.copo-3 {
+    top: 35%;
+    left: 3%;
+    width: 55px;
+}
+
+.copo-4 {
+    top: 42%;
+    right: 5%;
+    width: 100px;
+}
+
+.copo-5 {
+    top: 65%;
+    left: 15%;
+    width: 70px;
+}
+
+.copo-6 {
+    top: 72%;
+    right: 18%;
+    width: 85px;
+}
+
+.copo-7 {
+    bottom: 5%;
+    left: 5%;
+    width: 60px;
+}
+
+.copo-8 {
+    bottom: 8%;
+    right: 7%;
+    width: 95px;
+}
+
+.copo-9 {
+    top: 5%;
+    left: 48%;
+    width: 50px;
+}
+
+
+/* Muñecos de nieve */
+
+.muneco {
+    position: absolute;
+    height: auto;
+    opacity: 0.9;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.muneco-1 {
+    top: 25%;
+    left: 12%;
+    width: 180px;
+}
+
+.muneco-2 {
+    bottom: 22%;
+    left: 5%;
+    width: 180px;
+}
+
+.muneco-3 {
+    top: 55%;
+    right: 12%;
+    width: 180px;
+}
+
+
+/* Contenido principal */
+.contenido {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    width: 100%;
+    min-height: 100vh;
+    padding: 30px;
+
+    text-align: center;
+}
+
+
+.logo {
+    width: 100px;
+    height: auto;
+}
+
+
+h1 {
+    color: var(--Texto_principal);
+    font-size: 3rem;
+    margin-top: 8%;
+}
+
+p {
+    color: var(--Texto_secundario);
+    font-size: 1.2rem;
+}
+
+/* Formulario */
+form {
+    margin-top: 20px auto 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 280px;
+}
+
+label {
+    color: var(--Texto_principal);
+    font-weight: bold;
+    text-align: center;
+}
+
+input {
+    margin-top: 10px;
+    padding: 12px;
+    border: 1px solid var(--Color_borde);
+    border-radius: var(--Radio);
+    font-size: 1rem;
+    outline: none;
+}
+
+input:focus {
+    border-color: var(--Color_secundario);
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+
+    .muneco-1 {
+        left: 5%;
+    }
+
+    .muneco-2 {
+        left: 3%;
+    }
+
+    .muneco-3 {
+        right: 5%;
+    }
+
+}
+
+/* Movil */
+@media (max-width: 650px) {
+
+    /* Copos */
+
+    .copo {
+        width: 45px;
+    }
+
+    .copo-1,
+    .copo-4,
+    .copo-8 {
+        width: 55px;
+    }
+
+    /* Muñecos */
+
+    .muneco {
+        width: 55px;
+    }
+
+    .muneco-1,
+    .muneco-3 {
+        width: 75px;
+    }
+
+    .muneco-2 {
+        width: 65px;
+    }
+
+    /* Contenido */
+
+    .contenido {
+        padding: 20px;
+    }
+
+    .logo {
+        width: 80px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+
+}
