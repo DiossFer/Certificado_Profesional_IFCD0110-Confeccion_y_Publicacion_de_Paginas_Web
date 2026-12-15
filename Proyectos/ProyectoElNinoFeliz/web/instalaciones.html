@@ -14,6 +14,7 @@
     <title>El Niño Feliz</title>
 
     <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/instalaciones.css">
 
     <!-- Tipografías -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -89,31 +90,310 @@
 
 
     <!-- Main -->
-    <main>
+    <main class="instalaciones-main">
 
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <p style="text-align: center;">TODO Instalaciones</p>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
-        <br>
+
+        <!-- Cabecera -->
+        <section class="instalaciones-cabecera">
+
+            <span class="instalaciones-etiqueta">¡Un espacio para disfrutar!</span>
+
+            <h1>Descubre nuestras instalaciones</h1>
+
+            <p>En El Niño Feliz contamos con un local de 200 m² preparado para disfrutar, jugar y compartir momentos especiales. Nuestro espacio reúne diferentes zonas pensadas para que cada celebración tenga todo lo necesario para convertirse en un recuerdo inolvidable.</p>
+
+        </section>
+
+
+        <!-- Navegacion por zonas -->
+        <nav class="instalaciones-menu" aria-label="Navegación por las zonas de las instalaciones">
+
+            <ul>
+                <li><a href="#parque-bolas">Parque de bolas</a></li>
+                <li><a href="#zona-juegos">Zona de juegos</a></li>
+                <li><a href="#zona-meriendas">Zona de meriendas</a></li>
+                <li><a href="#disfraces">Disfraces y maquillaje</a></li>
+                <li><a href="#rincon-fotografico">Rincón fotográfico</a></li>
+            </ul>
+
+        </nav>
+
+
+        <!-- Vista general -->
+        <section class="instalaciones-vista">
+
+            <div class="instalaciones-titulo">
+
+                <span class="instalaciones-etiqueta">Un primer vistazo</span>
+
+                <h2>Un lugar lleno de posibilidades</h2>
+
+                <p>Explora algunas de las zonas que forman parte de nuestro espacio y descubre todo lo que te espera en El Niño Feliz.</p>
+
+            </div>
+
+
+            <!-- Carrusel -->
+            <div class="carrusel">
+
+                <!-- Boton anterior -->
+                <button type="button" class="carrusel-flecha anterior" id="anterior" aria-label="Imagen anterior">
+                    &#10094;
+                </button>
+
+
+                <!-- Imagenes -->
+                <div class="carrusel-contenido" id="carrusel-contenido">
+
+                    <!-- Imagen 1 -->
+                    <div class="diapositiva activa">
+
+                        <img src="../multimedia/img_1.jpg" alt="Vista del parque de bolas">
+
+                        <div class="informacion-diapositiva">
+                            <h3>Parque de bolas</h3>
+                            <p>Un espacio para jugar, explorar y disfrutar de momentos llenos de diversión.</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Imagen 2 -->
+                    <div class="diapositiva">
+
+                        <img src="../multimedia/img_2.jpg" alt="Zona de juegos infantiles">
+
+                        <div class="informacion-diapositiva">
+                            <h3>Zona de juegos</h3>
+                            <p>Diferentes propuestas para compartir momentos de diversión.</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Imagen 3 -->
+                    <div class="diapositiva">
+
+                        <img src="../multimedia/img_3.jpg" alt="Zona de mesas para meriendas">
+
+                        <div class="informacion-diapositiva">
+                            <h3>Zona de meriendas</h3>
+                            <p>Un espacio preparado para disfrutar juntos de la celebración.</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Imagen 4 -->
+                    <div class="diapositiva">
+
+                        <img src="../multimedia/img_4.jpg" alt="Zona de disfraces y maquillaje">
+
+                        <div class="informacion-diapositiva">
+                            <h3>Disfraces y maquillaje</h3>
+                            <p>Un rincón para dejar volar la imaginación.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Boton siguiente -->
+                <button type="button" class="carrusel-flecha siguiente" id="siguiente" aria-label="Imagen siguiente">
+                    &#10095;
+                </button>
+
+            </div>
+
+
+            <!-- Indicadores -->
+            <div class="indicadores" id="indicadores"></div>
+
+        </section>
+
+
+        <!-- Galeria de instalaciones -->
+        <section class="instalaciones-zonas">
+
+            <div class="instalaciones-titulo">
+
+                <span class="instalaciones-etiqueta">Conoce cada rincón</span>
+
+                <h2>Nuestras zonas</h2>
+
+                <p>Te mostramos con más detalle los diferentes espacios que encontrarás en nuestras instalaciones.</p>
+
+            </div>
+
+
+            <!-- Parque de bolas -->
+            <div class="zona-instalacion" id="parque-bolas">
+
+                <div class="zona-contenido">
+
+                    <h3>Parque de bolas</h3>
+
+                    <p>Uno de los espacios protagonistas de nuestro local. Un lugar pensado para que los más pequeños puedan disfrutar del juego y compartir momentos de diversión.</p>
+
+                    <ul>
+                        <li>Espacio dedicado al juego y la diversión.</li>
+                        <li>Un entorno colorido pensado para los más pequeños.</li>
+                        <li>Una de las zonas principales de nuestras celebraciones.</li>
+                    </ul>
+
+                </div>
+
+
+                <!-- Fotografias -->
+                <div class="galeria-zona">
+
+                    <img src="../multimedia/img_1.jpg" alt="Vista general del parque de bolas" loading="lazy">
+
+                    <img src="../multimedia/parque_bolas_2.jpg" alt="Detalle del parque de bolas" loading="lazy">
+
+                </div>
+
+            </div>
+
+
+            <!-- Zona de juegos -->
+            <div class="zona-instalacion zona-alternativa" id="zona-juegos">
+
+                <div class="zona-contenido">
+
+                    <h3>Zona de juegos</h3>
+
+                    <p>Contamos con un espacio dedicado a diferentes juegos y actividades, donde los niños pueden compartir, participar y disfrutar de distintas formas de entretenimiento.</p>
+
+                    <ul>
+                        <li>Juegos para compartir con otros niños.</li>
+                        <li>Actividades para disfrutar en grupo.</li>
+                        <li>Un espacio pensado para la diversión.</li>
+                    </ul>
+
+                </div>
+
+
+                <!-- Fotografias -->
+                <div class="galeria-zona">
+
+                    <img src="../multimedia/zona_juegos_1.jpg" alt="Vista general de la zona de juegos" loading="lazy">
+
+                    <img src="../multimedia/zona_juegos_2.jpg" alt="Detalle de los juegos disponibles" loading="lazy">
+
+                </div>
+
+            </div>
+
+
+            <!-- Zona de meriendas -->
+            <div class="zona-instalacion" id="zona-meriendas">
+
+                <div class="zona-contenido">
+
+                    <h3>Zona de meriendas</h3>
+
+                    <p>Disponemos de una zona con mesas y sillas preparada para compartir la merienda, reunir a los invitados y disfrutar de los momentos más especiales de cada celebración.</p>
+
+                    <ul>
+                        <li>Mesas y sillas para los invitados.</li>
+                        <li>Espacio destinado a meriendas y celebraciones.</li>
+                        <li>Un lugar para compartir y descansar entre juegos.</li>
+                    </ul>
+
+                </div>
+
+
+                <!-- Fotografias -->
+                <div class="galeria-zona">
+
+                    <img src="../multimedia/zona_meriendas_1.jpg" alt="Vista general de la zona de meriendas" loading="lazy">
+
+                    <img src="../multimedia/zona_meriendas_2.jpg" alt="Detalle de las mesas y sillas" loading="lazy">
+
+                </div>
+
+            </div>
+
+
+            <!-- Disfraces y maquillaje -->
+            <div class="zona-instalacion zona-alternativa" id="disfraces">
+
+                <div class="zona-contenido">
+
+                    <h3>Disfraces y maquillaje</h3>
+
+                    <p>La imaginación también tiene su espacio en El Niño Feliz. Contamos con disfraces y propuestas de maquillaje y pintacaras para añadir un toque especial y creativo a las celebraciones.</p>
+
+                    <ul>
+                        <li>Disfraces y complementos.</li>
+                        <li>Maquillaje y pintacaras.</li>
+                        <li>Actividades para dejar volar la imaginación.</li>
+                    </ul>
+
+                </div>
+
+
+                <!-- Fotografias -->
+                <div class="galeria-zona">
+
+                    <img src="../multimedia/disfraces_1.jpg" alt="Disfraces y complementos infantiles" loading="lazy">
+
+                    <img src="../multimedia/disfraces_2.jpg" alt="Actividad de maquillaje y pintacaras" loading="lazy">
+
+                </div>
+
+            </div>
+
+
+            <!-- Rincon fotografico -->
+            <div class="zona-instalacion" id="rincon-fotografico">
+
+                <div class="zona-contenido">
+
+                    <h3>Rincón fotográfico</h3>
+
+                    <p>Las celebraciones están llenas de pequeños momentos que merece la pena recordar. Por eso contamos con un espacio pensado para hacer fotografías y conservar esos recuerdos tan especiales.</p>
+
+                    <ul>
+                        <li>Un espacio dedicado a las fotografías.</li>
+                        <li>Un rincón para guardar recuerdos de cada celebración.</li>
+                        <li>Un complemento especial para nuestros eventos.</li>
+                    </ul>
+
+                </div>
+
+
+                <!-- Fotografias -->
+                <div class="galeria-zona">
+
+                    <img src="../multimedia/rincon_fotografico_1.jpg" alt="Vista del rincón fotográfico" loading="lazy">
+
+                    <img src="../multimedia/rincon_fotografico_2.jpg" alt="Detalle del espacio para fotografías" loading="lazy">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Cierre -->
+        <section class="instalaciones-final">
+
+            <h2>¡Te esperamos para disfrutar juntos!</h2>
+
+            <p>Ahora que conoces nuestro espacio, descubre los planes disponibles y prepara una celebración a tu medida.</p>
+
+            <a href="./planes.html" class="instalaciones-btn">Consulta nuestros planes</a>
+
+        </section>
 
     </main>
+
+
+
 
 
     <!-- Footer -->
@@ -190,6 +470,7 @@
 
 
     <script src="../script/script.js"></script>
+    <script src="../script/carrousel.js"></script>
 
 </body>
 
