@@ -6,6 +6,17 @@
     padding: 45px 0 80px;
 }
 
+.planes-presentacion {
+    width: 90%;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 45px;
+    text-align: center;
+    background: var(--Gradiante_presentacion);
+    border-radius: var(--Radio);
+    box-shadow: var(--Sombra_1);
+}
+
 .planes-main h1,
 .planes-main h2,
 .planes-main h3 {
@@ -19,7 +30,6 @@
 
 
 /* Presentacion */
-
 .planes-presentacion {
     max-width: 780px;
     margin: 0 auto 65px;
@@ -39,7 +49,6 @@
 
 
 /* Secciones */
-
 .planes-seccion {
     margin-bottom: 75px;
 }
@@ -64,7 +73,6 @@
 
 
 /* Planes */
-
 .planes-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -157,7 +165,6 @@
 
 
 /* Duración incluida */
-
 .plan-duracion {
     margin: 12px 0 15px;
     text-align: left;
@@ -171,7 +178,6 @@
 
 
 /* Características */
-
 .plan-tarjeta ul {
     display: grid;
     gap: 8px;
@@ -197,7 +203,6 @@
 
 
 /* Precio y selección */
-
 .plan-precio {
     margin-top: auto;
     padding-top: 15px;
@@ -230,7 +235,6 @@
 
 
 /* Menus */
-
 .menus-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -359,7 +363,6 @@
 
 
 /* Fecha y Horarios */
-
 .fecha-contenido {
     display: grid;
     grid-template-columns: 0.9fr 1.1fr;
@@ -400,7 +403,6 @@
 
 
 /* Selector de fecha */
-
 .campo-fecha {
     width: 100%;
     min-height: 54px;
@@ -434,7 +436,6 @@
 
 
 /* Horarios */
-
 .horarios-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -506,7 +507,6 @@
 
 
 /* Asistentes */
-
 .asistentes-contenido {
     max-width: 720px;
     padding: 22px 25px;
@@ -603,10 +603,7 @@
 }
 
 
-/* =========================================
-   DETALLES ADICIONALES
-========================================= */
-
+/* Detalles */
 .detalles-contenido {
     max-width: 850px;
 }
@@ -644,10 +641,7 @@
 }
 
 
-/* =========================================
-   CONTACTO
-========================================= */
-
+/* Contacto */
 .contacto-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -693,9 +687,7 @@
 }
 
 
-/* CIERRE DE LA SOLICITUD */
-
-
+/* Cierre */
 .reserva-final {
     max-width: 850px;
     margin-top: 35px;
@@ -756,10 +748,8 @@
     outline: 3px solid var(--Accion);
     outline-offset: 4px;
 }
-/* =========================================
-   RESPONSIVE
-========================================= */
 
+/* Tablet */
 @media (max-width: 1000px) {
 
     .planes-grid {
@@ -777,7 +767,7 @@
 
 }
 
-
+/* Movil */
 @media (max-width: 650px) {
 
     .planes-main {
