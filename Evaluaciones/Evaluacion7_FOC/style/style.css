@@ -37,6 +37,10 @@ body {
     background: var(--Fondo);
     color: var(--Texto_principal);
 }
+
+fieldset{
+    border: none;
+}
 .seccion{
     margin-top: 40px;
 }
