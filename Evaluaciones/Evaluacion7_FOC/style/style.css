@@ -9,7 +9,8 @@
     --Color_primario: #A9D6ED;
     --Color_secundario: #6CA6C9;
     --Accion: #C65D68;
-    --Acento: #D8B978;
+    --Acento_1: #D8B978;
+    --Acento_2: #21adea;
 
     /* Textos */
     --Texto_principal: #1D3155;
@@ -36,7 +37,16 @@ body {
     background: var(--Fondo);
     color: var(--Texto_principal);
 }
-
+.seccion{
+    margin-top: 40px;
+}
+.flex{
+    display: flex;
+}
+.doble{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
 
 /*Contenedor principal*/
 .contenedor {
@@ -112,7 +122,6 @@ body {
 
 
 /* Muñecos de nieve */
-
 .muneco {
     position: absolute;
     height: auto;
@@ -159,16 +168,14 @@ body {
 }
 
 
-.logo {
-    width: 100px;
-    height: auto;
-}
+#inicio{
+    margin-top: 8%;
 
+}
 
 h1 {
     color: var(--Texto_principal);
     font-size: 3rem;
-    margin-top: 8%;
 }
 
 p {
@@ -176,37 +183,61 @@ p {
     font-size: 1.2rem;
 }
 
+
 /* Formulario */
 form {
-    margin-top: 20px auto 20px;
+    margin: 40px auto 20px;
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    width: 280px;
+    gap: 20px;
+    width: 40%;
 }
 
 label {
     color: var(--Texto_principal);
     font-weight: bold;
-    text-align: center;
+    text-align: left;
 }
 
 input {
     margin-top: 10px;
     padding: 12px;
-    border: 1px solid var(--Color_borde);
-    border-radius: var(--Radio);
     font-size: 1rem;
     outline: none;
 }
 
-input:focus {
-    border-color: var(--Color_secundario);
+input#precio{
+    padding:0;
+}
+
+/* Especificos */
+.Datos-Personales{
+    margin: auto;
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+#servicios_necesarios{
+    margin: 30px auto 20px;
+    display: grid;
+    padding-left: 10%;
+    gap: 20%;
+    grid-template-columns: repeat(2, 35%);
+}
+.opcion-servicio{
+    padding: 10px;
+    border: var(--Tarjetas) solid 2px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.opcion-servicio:has(input[type="checkbox"]:checked) {
+    border: var(--Acento_2) solid 2px;
 }
 
 /* Tablet */
 @media (max-width: 1000px) {
-
+    
     .muneco-1 {
         left: 5%;
     }
@@ -219,13 +250,19 @@ input:focus {
         right: 5%;
     }
 
+    .Datos-Personales{
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    #servicios_necesarios{
+        grid-template-columns: repeat(1, 1fr);
+    }
+
 }
 
 /* Movil */
 @media (max-width: 650px) {
-
     /* Copos */
-
     .copo {
         width: 45px;
     }
@@ -267,6 +304,14 @@ input:focus {
 
     p {
         font-size: 1rem;
+    }
+
+    .Datos-Personales{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    
+    #servicios_necesarios{
+        grid-template-columns: repeat(1, 1fr);
     }
 
 }

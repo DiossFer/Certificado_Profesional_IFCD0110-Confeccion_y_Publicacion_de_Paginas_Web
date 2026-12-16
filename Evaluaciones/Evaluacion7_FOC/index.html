@@ -49,23 +49,149 @@
         <section class="contenido">
 
 
-            <h1>Formulario Temático</h1>
+            <p id="inicio"><strong>NUEVO PROYECTO</strong></p>
+            <h1>Cuéntanos sobre tu idea</h1>
+            <p>Completa los detalles técnicos y de presupuesto para preparar una propuesta a medida</p>
 
             <form>
-                <label>¿Cómo te llamas?<input type="text" name="nombre" placeholder="Escribe tu nombre"></label><br><br>
-                <label>¿Cómo te llamas?<input type="text" name="nombre" placeholder="Escribe tu nombre"></label><br><br>
-                <label>¿Cómo te llamas?<input type="text" name="nombre" placeholder="Escribe tu nombre"></label><br><br>
-                <label>¿Cómo te llamas?<input type="text" name="nombre" placeholder="Escribe tu nombre"></label><br><br>
-                <label>¿Cómo te llamas?<input type="text" name="nombre" placeholder="Escribe tu nombre"></label><br><br>
-                <label>¿Cómo te llamas?<input type="text" name="nombre" placeholder="Escribe tu nombre"></label><br><br>
-                <label>¿Cómo te llamas?<input type="text" name="nombre" placeholder="Escribe tu nombre"></label><br><br>
-                <label>¿Cómo te llamas?<input type="text" name="nombre" placeholder="Escribe tu nombre"></label><br><br>
-                <label>¿Cómo te llamas?<input type="text" name="nombre" placeholder="Escribe tu nombre"></label><br><br>
-                <label>¿Cómo te llamas?<input type="text" name="nombre" placeholder="Escribe tu nombre"></label><br><br>
-                <label>¿Cómo te llamas?<input type="text" name="nombre" placeholder="Escribe tu nombre"></label><br><br>
-                <label>¿Cómo te llamas?<input type="text" name="nombre" placeholder="Escribe tu nombre"></label><br><br>
-                <label>¿Cómo te llamas?<input type="text" name="nombre" placeholder="Escribe tu nombre"></label><br><br>
-                <label>¿Cómo te llamas?<input type="text" name="nombre" placeholder="Escribe tu nombre"></label><br><br>
+
+                <!-- Datos Personales -->
+                <!-- fieldset para agrupar en formularios -->
+                <fieldset class="seccion Datos-Personales">
+                    
+                    <!-- <legend>Datos personales</legend> --> <!-- veo relacion entre ellos por eso uso fieldset pero no pondre legend en vista de que no se aprecia en el de muestra -->
+
+                    <!-- label para complementar un imput puede (tenerlo dentro o despues) -->
+                    <!-- imput type text ==> para introducir texto -->
+                    <label for="nombre_completo"><strong>Nombre completo *</strong><br><input type="text" name="nombre_completo" placeholder="Ej. Carlos Mendoza" required></label>
+                    
+                    <!-- imput type email ==> para introducir un email -->
+                    <label for="correo"><strong>Correo corporativo *</strong><br><input type="email" name="correo" placeholder="carlos@empresa.com" required></label>
+
+                    <!-- imput type tel ==> para introducir un telefono -->
+                    <label for="telefono"><strong>Teléfono de contacto</strong><br><input type="tel" name="telefono" placeholder="+34 600 000 000"></label>
+
+                    <!-- imput type date ==> para introducir una fecha -->
+                    <label for="fecha_lanzamiento"><strong>Fecha estimada de lanzamiento</strong><br><input type="date" name="fecha_lanzamiento"></label>
+                
+                </fieldset>
+
+                <!-- Servicios Necesarios -->
+                <div class="seccion servicios">
+                    <label for="servicios_necesarios"><strong>¿Qué servicios necesitas? (Selecciona uno o varios)</strong></label>
+
+                    <fieldset id="servicios_necesarios">
+
+                        <label class="opcion-servicio">
+                            <input type="checkbox" name="servicios_necesarios[]" value="disenioweb">
+                            <span class="tarjeta-servicios">
+                                <strong>Diseño Web</strong>
+                                <br>
+                                <small>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;UI/UX y Maquetación</small>
+                            </span>
+                        </label>
+
+                        <label class="opcion-servicio">
+                            <input type="checkbox" name="servicios_necesarios[]" value="ecommerce">
+                            <span class="tarjeta-servicios">
+                                <strong>E-Commerce</strong>
+                                <br>
+                                <small>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tienda online completa</small>
+                            </span>
+                        </label>
+                        <label class="opcion-servicio">
+                            <input type="checkbox" name="servicios_necesarios[]" value="branding">
+                            <span class="tarjeta-servicios">
+                                <strong>Branding</strong>
+                                <br>
+                                <small>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Identidad y logotipo</small>
+                            </span>
+                        </label>
+                        <label class="opcion-servicio">
+                            <input type="checkbox" name="servicios_necesarios[]" value="seoperformance">
+                            <span class="tarjeta-servicios">
+                                <strong>SEO & Performance</strong>
+                                <br>
+                                <small>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Optimización web</small>
+                            </span>
+                        </label>
+                    
+                    </fieldset>
+                </div>
+
+                <!-- Selector de empresa & Color principal -->
+                <div class="seccion doble">
+
+                    <!-- Selector de empresa -->
+                    <div class="empresa">
+                        <label for="empresa">Sector de la empresa</label><br>
+                        <select id="empresa" name="empresa">
+                            <option value="software">Software / Saas</option>
+                            <option value="bi">Business Intelligence</option>
+                            <option value="web">Programación Web</option>
+                            <option value="marketing">Marketing Digital</option>
+                        </select>                    
+                    </div>  
+
+                    <!-- Color principal -->
+                     <div class="color-principal">
+
+                        <label for="color">Color principal de tu marca</label><br>
+                        <input type="color" name="color"> <span>Haz clic para elegir el tono</span>
+                    </div>
+                    
+                </div>
+
+                <!-- Presupuesto estimado -->
+                 <div class="seccion presupuesto">
+                    <div class="presupuesto-valor">
+                        <label for="presupuesto">Presupuesto estimado</label>
+                        <output id="valor-presupuesto" for="presupuesto">1500</output> <span>€ - 15.000€+</span>
+                    </div>
+
+                    <input
+                        type="range"
+                        id="precio"
+                        name="asistentes"
+                        min="1500"
+                        max="15000"
+                        step="100"
+                        value="1500"
+                        oninput="document.getElementById('valor-presupuesto').value = this.value"
+                    >
+                </div>
+
+                <!-- Referencias -->
+                <div class="seccion referencias">
+                    <label for="referencias"> Adjuntar briefing o referencias (PDF, ZIP)</label><br>
+                    <input name="referencias" type="file">
+                </div>
+
+                <!-- Descripcion -->
+                <div class="seccion descripcion">
+                    <label for="descripcion">Descripción del proyecto *</label><br>
+                    <textarea name="descripcion" id="descripcion" required></textarea>
+                </div>
+
+                <!-- Final -->
+                <div class="seccion flex">
+                    <!-- Privacidad -->
+                    <div>
+                        <label for="privacidad"><input name="privacidad" type="checkbox"> He leído y acepto la <a href="./web/privacidad.html">política de privacidad</a>.</label>
+                    </div>
+
+                    <!-- Limpiar -->
+                    <div class="limpiar">
+                        <label for="limpiar">Limpiar<input name="limpiar" type="reset" value=""></label>
+                    </div>
+
+                    <!-- Enviar -->
+                    <div class="enviar">
+                        <input type="submit" value="">
+                    </div>
+                </div>
+
+
             </form>
 
         </section>
