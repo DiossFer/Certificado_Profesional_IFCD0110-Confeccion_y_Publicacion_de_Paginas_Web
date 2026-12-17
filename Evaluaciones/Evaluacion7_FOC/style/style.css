@@ -1,9 +1,12 @@
+
 /* Variables */
 :root {
 
     /* Fondos */
     --Fondo: #eaf6ff;
     --Tarjetas: #1D3155;
+    --Blanco: #F0F8FF;
+    --Gradiante_1: linear-gradient(135deg, #eaf6ff, #dceffa, #c8e5f5);
 
     /* Colores */
     --Color_primario: #A9D6ED;
@@ -24,6 +27,7 @@
     --Transicion: 0.3s;
 }
 
+
 /* Generales */
 * {
     margin: 0;
@@ -34,25 +38,34 @@
 body {
     min-height: 100vh;
     font-family: Arial, sans-serif;
-    background: var(--Fondo);
+    background: var(--Gradiante_1);
     color: var(--Texto_principal);
 }
 
-fieldset{
+fieldset {
     border: none;
 }
-.seccion{
+
+.seccion {
     margin-top: 40px;
 }
-.flex{
+
+.flex {
     display: flex;
-}
-.doble{
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
-/*Contenedor principal*/
+.doble {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+
+/* Contenedor principal */
 .contenedor {
     position: relative;
     width: 100%;
@@ -171,10 +184,10 @@ fieldset{
     text-align: center;
 }
 
-
-#inicio{
+#inicio {
     margin-top: 8%;
-
+    color: var(--Acento_2);
+    letter-spacing: 2px;
 }
 
 h1 {
@@ -191,10 +204,16 @@ p {
 /* Formulario */
 form {
     margin: 40px auto 20px;
+    padding: 40px;
     display: flex;
     flex-direction: column;
     gap: 20px;
-    width: 40%;
+    width: 55%;
+    max-width: 850px;
+    background: var(--Blanco);
+    border: 1px solid var(--Color_borde);
+    border-radius: 20px;
+    box-shadow: var(--Sombra);
 }
 
 label {
@@ -203,45 +222,221 @@ label {
     text-align: left;
 }
 
-input {
+input,
+select,
+textarea {
     margin-top: 10px;
     padding: 12px;
+    font-family: inherit;
     font-size: 1rem;
+    color: var(--Texto_principal);
+    border: 1px solid var(--Color_borde);
+    border-radius: 8px;
     outline: none;
+    background: var(--Texto_blanco);
+    transition: var(--Transicion);
 }
 
-input#precio{
-    padding:0;
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
 }
+
+input[type="file"] {
+    width: 100%;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--Acento_2);
+    box-shadow: 0 0 5px rgba(33, 173, 234, 0.25);
+}
+
+input#presupuesto {
+    padding: 0;
+    width: 100%;
+    accent-color: var(--Acento_2);
+    cursor: pointer;
+}
+
+input[type="checkbox"] {
+    accent-color: var(--Acento_2);
+    cursor: pointer;
+}
+
+input[type="color"] {
+    width: 55px;
+    height: 45px;
+    padding: 4px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+input[type="file"] {
+    width: 100%;
+}
+
+select {
+    cursor: pointer;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
 
 /* Especificos */
-.Datos-Personales{
+
+/* Datos personales */
+.Datos-Personales {
     margin: auto;
     display: grid;
     gap: 30px;
     grid-template-columns: repeat(2, 1fr);
 }
 
-#servicios_necesarios{
+
+/* Servicios */
+#servicios_necesarios {
     margin: 30px auto 20px;
     display: grid;
-    padding-left: 10%;
-    gap: 20%;
-    grid-template-columns: repeat(2, 35%);
+    padding-left: 0;
+    gap: 20px;
+    grid-template-columns: repeat(2, 1fr);
 }
-.opcion-servicio{
-    padding: 10px;
+
+.opcion-servicio {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
     border: var(--Tarjetas) solid 2px;
     border-radius: 8px;
     cursor: pointer;
+    transition: var(--Transicion);
 }
+
+.opcion-servicio input {
+    margin: 0;
+}
+
+.opcion-servicio:hover {
+    background: var(--Fondo);
+}
+
 .opcion-servicio:has(input[type="checkbox"]:checked) {
     border: var(--Acento_2) solid 2px;
+    background: var(--Fondo);
 }
+
+.tarjeta-servicios small {
+    color: var(--Texto_secundario);
+    font-weight: normal;
+}
+
+
+/* Presupuesto */
+.presupuesto-guia {
+    display: flex;
+    justify-content: space-between;
+    color: var(--Texto_secundario);
+    font-size: 0.85rem;
+    margin-top: 8px;
+}
+
+
+/* Empresa y color */
+.empresa,
+.color-principal {
+    text-align: left;
+}
+
+.color-principal span {
+    font-size: 0.85rem;
+    color: var(--Texto_secundario);
+}
+
+
+/* Presupuesto */
+.presupuesto-valor {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.presupuesto-valor output {
+    font-weight: bold;
+    color: var(--Acento_2);
+    font-size: 1.2rem;
+}
+
+
+/* Referencias */
+.referencias {
+    text-align: left;
+}
+
+
+/* Descripción */
+.descripcion {
+    text-align: left;
+}
+
+
+/* Parte final */
+.privacidad label {
+    font-size: 0.85rem;
+    font-weight: normal;
+}
+
+.privacidad input {
+    margin: 0 5px 0 0;
+}
+
+a {
+    color: var(--Acento_2);
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: 1px solid var(--Color_borde);
+    border-radius: 8px;
+    background: var(--Texto_blanco);
+    color: var(--Texto_principal);
+    cursor: pointer;
+    transition: var(--Transicion);
+}
+
+.limpiar button:hover {
+    background: var(--Fondo);
+}
+
+.enviar button {
+    background: var(--Acento_2);
+    color: var(--Texto_blanco);
+    border-color: var(--Acento_2);
+}
+
+.enviar button:hover {
+    background: var(--Tarjetas);
+    border-color: var(--Tarjetas);
+}
+
+
 
 /* Tablet */
 @media (max-width: 1000px) {
-    
+
     .muneco-1 {
         left: 5%;
     }
@@ -254,18 +449,24 @@ input#precio{
         right: 5%;
     }
 
-    .Datos-Personales{
+    form {
+        width: 75%;
+    }
+
+    .Datos-Personales {
         grid-template-columns: repeat(1, 1fr);
     }
 
-    #servicios_necesarios{
+    #servicios_necesarios {
         grid-template-columns: repeat(1, 1fr);
     }
 
 }
 
+
 /* Movil */
 @media (max-width: 650px) {
+
     /* Copos */
     .copo {
         width: 45px;
@@ -277,8 +478,8 @@ input#precio{
         width: 55px;
     }
 
-    /* Muñecos */
 
+    /* Muñecos */
     .muneco {
         width: 55px;
     }
@@ -292,14 +493,10 @@ input#precio{
         width: 65px;
     }
 
-    /* Contenido */
 
+    /* Contenido */
     .contenido {
         padding: 20px;
-    }
-
-    .logo {
-        width: 80px;
     }
 
     h1 {
@@ -310,12 +507,39 @@ input#precio{
         font-size: 1rem;
     }
 
-    .Datos-Personales{
+    form {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .Datos-Personales {
         grid-template-columns: repeat(1, 1fr);
     }
-    
-    #servicios_necesarios{
+
+    #servicios_necesarios {
         grid-template-columns: repeat(1, 1fr);
+    }
+
+    .doble {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .flex {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .flex > div {
+        width: 100%;
+    }
+
+    .limpiar button,
+    .enviar button {
+        width: 100%;
+    }
+
+    .presupuesto-valor {
+        justify-content: space-between;
     }
 
 }

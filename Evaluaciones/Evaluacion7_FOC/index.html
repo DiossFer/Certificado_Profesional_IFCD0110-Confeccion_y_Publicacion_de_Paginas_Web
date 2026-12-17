@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -9,7 +10,7 @@
 
     <meta name="author" content="Fernando de Dios Ortega Castro">
 
-    <meta name="description" content="Actividad 1 de la Evaluacion 7 (Evaluacion 1 UF1304)" >
+    <meta name="description" content="Actividad 1 de la Evaluacion 7 (Evaluacion 1 UF1304)">
 
     <title>Evaluacion 7 FOC</title>
 
@@ -18,8 +19,6 @@
     <link rel="icon" type="image/png" sizes="32x32" href="./multimedia/logo.png">
 
 </head>
-
-
 
 <body>
 
@@ -53,41 +52,51 @@
             <h1>Cuéntanos sobre tu idea</h1>
             <p>Completa los detalles técnicos y de presupuesto para preparar una propuesta a medida</p>
 
-            <form>
+            <form action="#" method="post" enctype="multipart/form-data">
 
                 <!-- Datos Personales -->
-                <!-- fieldset para agrupar en formularios -->
+                <!-- fieldset para agrupar campos relacionados -->
                 <fieldset class="seccion Datos-Personales">
-                    
                     <!-- <legend>Datos personales</legend> --> <!-- veo relacion entre ellos por eso uso fieldset pero no pondre legend en vista de que no se aprecia en el de muestra -->
 
-                    <!-- label para complementar un imput puede (tenerlo dentro o despues) -->
-                    <!-- imput type text ==> para introducir texto -->
-                    <label for="nombre_completo"><strong>Nombre completo *</strong><br><input type="text" name="nombre_completo" placeholder="Ej. Carlos Mendoza" required></label>
-                    
-                    <!-- imput type email ==> para introducir un email -->
-                    <label for="correo"><strong>Correo corporativo *</strong><br><input type="email" name="correo" placeholder="carlos@empresa.com" required></label>
+                    <!-- imput type text ==> para introducir texto, en este caso el nombre -->
+                    <label for="nombre_completo"><strong>Nombre completo *</strong><br>
+                        <input type="text" id="nombre_completo" name="nombre_completo" placeholder="Ej. Carlos Mendoza" required>
+                    </label>
 
-                    <!-- imput type tel ==> para introducir un telefono -->
-                    <label for="telefono"><strong>Teléfono de contacto</strong><br><input type="tel" name="telefono" placeholder="+34 600 000 000"></label>
+                    <!-- imput type email ==> para introducir un email, en este caso el corrreo corporativo -->
+                    <label for="correo"><strong>Correo corporativo *</strong><br>
+                        <input type="email" id="correo" name="correo" placeholder="carlos@empresa.com" required>
+                    </label>
 
-                    <!-- imput type date ==> para introducir una fecha -->
-                    <label for="fecha_lanzamiento"><strong>Fecha estimada de lanzamiento</strong><br><input type="date" name="fecha_lanzamiento"></label>
-                
+                    <!-- imput type tel ==> para introducir un telefono, el telefono del contacto del solicitante -->
+                    <label for="telefono"><strong>Teléfono de contacto</strong><br>
+                        <input type="tel" id="telefono" name="telefono" placeholder="+34 600 000 000">
+                    </label>
+
+                    <!-- imput type date ==> para introducir una fecha, la fecha estimada de lanzamiento -->
+                    <label for="fecha_lanzamiento"><strong>Fecha estimada de lanzamiento</strong><br>
+                        <input type="date" id="fecha_lanzamiento" name="fecha_lanzamiento">
+                    </label>
+
                 </fieldset>
+
 
                 <!-- Servicios Necesarios -->
                 <div class="seccion servicios">
-                    <label for="servicios_necesarios"><strong>¿Qué servicios necesitas? (Selecciona uno o varios)</strong></label>
+
+                    <p><strong>¿Qué servicios necesitas? (Selecciona uno o varios)</strong></p>
 
                     <fieldset id="servicios_necesarios">
 
+                        <!-- Type checkbox, permite seleccionar 0, 1 o todos. -->
+                        <!-- Todo el contenido del label sera seleccionable, aqui mon tamos la tarjeta con la opcion y el imput le da la funcionalidad -->
                         <label class="opcion-servicio">
                             <input type="checkbox" name="servicios_necesarios[]" value="disenioweb">
                             <span class="tarjeta-servicios">
                                 <strong>Diseño Web</strong>
                                 <br>
-                                <small>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;UI/UX y Maquetación</small>
+                                <small>UI/UX y Maquetación</small>
                             </span>
                         </label>
 
@@ -96,27 +105,30 @@
                             <span class="tarjeta-servicios">
                                 <strong>E-Commerce</strong>
                                 <br>
-                                <small>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tienda online completa</small>
+                                <small>Tienda online completa</small>
                             </span>
                         </label>
+
                         <label class="opcion-servicio">
                             <input type="checkbox" name="servicios_necesarios[]" value="branding">
                             <span class="tarjeta-servicios">
                                 <strong>Branding</strong>
                                 <br>
-                                <small>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Identidad y logotipo</small>
+                                <small>Identidad y logotipo</small>
                             </span>
                         </label>
+
                         <label class="opcion-servicio">
                             <input type="checkbox" name="servicios_necesarios[]" value="seoperformance">
                             <span class="tarjeta-servicios">
                                 <strong>SEO & Performance</strong>
                                 <br>
-                                <small>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Optimización web</small>
+                                <small>Optimización web</small>
                             </span>
                         </label>
-                    
+
                     </fieldset>
+
                 </div>
 
                 <!-- Selector de empresa & Color principal -->
@@ -124,71 +136,123 @@
 
                     <!-- Selector de empresa -->
                     <div class="empresa">
+
                         <label for="empresa">Sector de la empresa</label><br>
+
+                        <!-- Select para reaqlizar el sector de la empresa -->
+                        <!-- Select permite elegir 1 entre todos los options o añadiendo multiple varias -->
                         <select id="empresa" name="empresa">
-                            <option value="software">Software / Saas</option>
+                            <option value="" selected disabled>Selecciona un sector</option>
+                            <option value="software">Software / SaaS</option>
                             <option value="bi">Business Intelligence</option>
                             <option value="web">Programación Web</option>
                             <option value="marketing">Marketing Digital</option>
-                        </select>                    
-                    </div>  
+                        </select>
+
+                    </div>
+
 
                     <!-- Color principal -->
-                     <div class="color-principal">
+                    <div class="color-principal">
 
                         <label for="color">Color principal de tu marca</label><br>
-                        <input type="color" name="color"> <span>Haz clic para elegir el tono</span>
+
+                        <!-- Input de tipo color para seleccionar el color principal -->
+                        <input type="color" id="color" name="color" value="#A9D6ED">
+
+                        <span>Haz clic para elegir el tono</span>
+
                     </div>
-                    
+
                 </div>
 
+
                 <!-- Presupuesto estimado -->
-                 <div class="seccion presupuesto">
+                <div class="seccion presupuesto">
+
                     <div class="presupuesto-valor">
+
                         <label for="presupuesto">Presupuesto estimado</label>
-                        <output id="valor-presupuesto" for="presupuesto">1500</output> <span>€ - 15.000€+</span>
+
+                        <!-- Usaremos output para mostrar el valor actual del rango -->
+                        <output id="valor-presupuesto" for="presupuesto">1.500</output>
+
+                        <span>€ 1.500 - 15.000€+</span>
+
                     </div>
 
+                    <!-- Input de tipo range para seleccionar el presupuesto -->
+                    <!-- oninput para actualizar el valor del output -->
                     <input
                         type="range"
-                        id="precio"
-                        name="asistentes"
+                        id="presupuesto"
+                        name="presupuesto"
                         min="1500"
                         max="15000"
                         step="100"
                         value="1500"
-                        oninput="document.getElementById('valor-presupuesto').value = this.value"
+                        oninput="document.getElementById('valor-presupuesto').value = Number(this.value).toLocaleString('es-ES')"
                     >
+                    <!-- Valores orientativos del presupuesto -->
+                    <div class="presupuesto-guia">
+                        <small>1.500€</small>
+                        <small>5.000€</small>
+                        <small>10.000€</small>
+                        <small>15.000€+</small>
+                    </div>
+
                 </div>
+
 
                 <!-- Referencias -->
                 <div class="seccion referencias">
-                    <label for="referencias"> Adjuntar briefing o referencias (PDF, ZIP)</label><br>
-                    <input name="referencias" type="file">
+
+                    <label for="referencias">Adjuntar briefing o referencias (PDF, ZIP)</label><br>
+                    <!-- Input de tipo file para subir archivos permitiendo solo pdf y zip -->
+                    <input id="referencias" name="referencias" type="file" accept=".pdf,.zip">
+
                 </div>
+
 
                 <!-- Descripcion -->
                 <div class="seccion descripcion">
+
                     <label for="descripcion">Descripción del proyecto *</label><br>
-                    <textarea name="descripcion" id="descripcion" required></textarea>
+
+                    <!-- Textarea para ingresar la descripción del proyecto -->
+                    <textarea id="descripcion" name="descripcion" placeholder="Describe tus objetivos, público objetivo o páginas de referencia..." required></textarea>
+
                 </div>
+
 
                 <!-- Final -->
                 <div class="seccion flex">
+
                     <!-- Privacidad -->
-                    <div>
-                        <label for="privacidad"><input name="privacidad" type="checkbox"> He leído y acepto la <a href="./web/privacidad.html">política de privacidad</a>.</label>
+                    <div class="privacidad">
+
+                    <!-- Usaremos un checkbox y el contendo del label despues del imput para la casilla de privacidad -->
+                        <label for="privacidad">
+                            <input id="privacidad" name="privacidad" type="checkbox" required>
+                            He leído y acepto la <a href="./web/privacidad.html">política de privacidad</a>.
+                        </label>
+
                     </div>
 
                     <!-- Limpiar -->
                     <div class="limpiar">
-                        <label for="limpiar">Limpiar<input name="limpiar" type="reset" value=""></label>
+                        <!-- Usaremos un boton de tipo reset que es similar a un input de tipo reset pero este es mas completo a la hora de personalizar y añadir contenido en su interior -->
+                        <button type="reset">Limpiar</button>
+
                     </div>
+
 
                     <!-- Enviar -->
                     <div class="enviar">
-                        <input type="submit" value="">
+                        <!-- Usaremos un boton de tipo submit que es similar a un input de tipo submit pero este es mas completo a la hora de personalizar y añadir contenido en su interior -->
+                        <button type="submit">Enviar solicitud</button>
                     </div>
+
                 </div>
 
 
@@ -202,7 +266,3 @@
 
 
 </html>
-
-
-
-

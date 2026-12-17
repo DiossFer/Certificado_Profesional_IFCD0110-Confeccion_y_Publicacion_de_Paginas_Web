@@ -1,0 +1,85 @@
+
+/* Politica de privacidad */
+.politica {
+    width: 55%;
+    max-width: 850px;
+    margin: 40px auto 20px;
+    padding: 40px;
+    background: var(--Blanco);
+    border: 1px solid var(--Color_borde);
+    border-radius: 20px;
+    box-shadow: var(--Sombra);
+    text-align: left;
+}
+
+.fecha-politica {
+    font-size: 0.9rem;
+    color: var(--Texto_secundario);
+    text-align: right;
+}
+
+.apartado-politica {
+    margin-top: 30px;
+}
+
+.apartado-politica h2 {
+    margin-bottom: 12px;
+    color: var(--Acento_2);
+    font-size: 1.25rem;
+}
+
+.apartado-politica p {
+    margin-bottom: 12px;
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.apartado-politica ul {
+    margin: 10px 0 15px 25px;
+    color: var(--Texto_secundario);
+    line-height: 1.8;
+}
+
+.volver {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.volver a {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--Acento_2);
+    color: var(--Texto_blanco);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: var(--Transicion);
+}
+
+.volver a:hover {
+    background: var(--Tarjetas);
+}
+
+
+/* Adaptacion de privacidad a tablet y movil */
+@media (max-width: 1000px) {
+
+    .politica {
+        width: 75%;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .politica {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .apartado-politica h2 {
+        font-size: 1.1rem;
+    }
+
+}
