@@ -432,7 +432,10 @@ button {
     border-color: var(--Tarjetas);
 }
 
-
+.botones{
+    display: flex;
+    gap: 20px;
+}
 
 /* Tablet */
 @media (max-width: 1000px) {
