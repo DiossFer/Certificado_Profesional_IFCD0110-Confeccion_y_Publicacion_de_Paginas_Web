@@ -1,0 +1,29 @@
+.logo{
+    width: 100%;
+}
+.bajar{
+    margin-top: 35px;
+}
+.invisible{
+    visibility: hidden;
+}
+.item{
+    height: 30rem;
+}
+.edificio{
+    font-size: 3rem !important;
+}
+.boton-inscripcion{
+  border: none;
+  height: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  background-color: #fff;
+  padding: 0px 25px;
+  border-radius: 25px;
+  color: #006189;
+  transition: all .4s;
+  position: relative;
+  z-index: 3;
+
+}
