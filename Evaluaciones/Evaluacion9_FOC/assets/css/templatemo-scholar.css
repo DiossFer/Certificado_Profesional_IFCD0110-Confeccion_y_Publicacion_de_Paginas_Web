@@ -1160,7 +1160,7 @@ Team Style
   max-width: 220px;
   border-radius: 50%;
   position: absolute;
-  top: -110px;
+  top: -160px;
   left: 50%;
   transform: translateX(-110px);
   transition: all .3s;
@@ -1643,10 +1643,14 @@ footer {
   min-height: 150px;
   border-radius: 150px 150px 0px 0px;
 }
-
+footer h4{
+  padding-top: 20px;
+  color: white;
+}
 footer p {
+  margin-top: 10px;
   text-align: center;
-  line-height: 150px;
+  line-height: 30px;
   color: #fff;
   font-weight: 400;
 }
